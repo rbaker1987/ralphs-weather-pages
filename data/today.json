@@ -1,14 +1,14 @@
 {
  "east_texas": {
-  "date_label": "Sunday, Nov 29, 2026",
-  "issued": "7:30 PM CST",
+  "date_label": "Monday, Nov 30, 2026",
+  "issued": "6:45 AM CST",
   "chips": [
    {
-    "text": "Cool tonight, mid to upper 30s",
-    "kind": "cold"
+    "text": "Sunny, near 60 today",
+    "kind": ""
    },
    {
-    "text": "Warming to near 70 Tue and Wed",
+    "text": "Warming to the low 70s Wed",
     "kind": ""
    },
    {
@@ -17,45 +17,17 @@
    }
   ],
   "hi": 60,
-  "lo": 34,
-  "headline": "A clear, cool night after today's windy front. Sunny and warmer this week, then showers and storms likely Thursday.",
-  "summary": "Winds ease this evening and skies stay mostly clear. Lows drop to the mid to upper 30s by sunrise Monday, the coolest morning of the week, with patchy frost possible in rural low spots. Monday is sunny and near 60 with light winds. South winds bring highs near 68 Tuesday and the low 70s Wednesday. An upper-level storm system brings widespread rain and thunderstorms Thursday and Thursday night. Friday turns sunny and pleasant.",
-  "rain_note": "Dry through Wednesday. Showers and storms are likely Thursday, with NWS at 90 percent. Most models show about half an inch to an inch and a half, which would help the drought.",
+  "lo": 40,
+  "headline": "A chilly, clear start gives way to a sunny, mild afternoon. Warmer through Wednesday, then rain and storms Thursday.",
+  "summary": "Tyler's airport dipped to about freezing early this morning under clear, calm skies. Sunshine brings highs near 60 this afternoon with light southeast winds. Tonight is milder, with lows near 40. South winds push highs near 68 Tuesday and 72 Wednesday as moisture returns. An upper-level storm system brings widespread showers and thunderstorms Thursday, a few possibly strong to severe, then Friday turns sunny and pleasant. Another round of showers is possible Saturday night and Sunday.",
+  "rain_note": "Dry through Wednesday. NWS has showers and storms Thursday at 100 percent. NWS Shreveport expects about half an inch to more than an inch, and most global models show 0.4 to 1.5 inches, a welcome start on easing the drought.",
   "hourly": [
    {
-    "time": "9 PM",
-    "icon": "moon",
-    "temp": 47,
-    "sky": "Partly cloudy",
-    "wind": "NW 5 mph"
-   },
-   {
-    "time": "Midnight",
-    "icon": "moon",
-    "temp": 42,
-    "sky": "Partly cloudy",
-    "wind": "Calm"
-   },
-   {
-    "time": "3 AM",
-    "icon": "moon",
-    "temp": 38,
-    "sky": "Clear",
-    "wind": "Calm"
-   },
-   {
-    "time": "6 AM Mon",
+    "time": "8 AM",
     "icon": "sun",
-    "temp": 35,
-    "sky": "Clear, patchy frost in low spots",
-    "wind": "Calm"
-   },
-   {
-    "time": "9 AM",
-    "icon": "sun",
-    "temp": 43,
-    "sky": "Sunny",
-    "wind": "Calm"
+    "temp": 36,
+    "sky": "Sunny, chilly",
+    "wind": "E 5 mph"
    },
    {
     "time": "Noon",
@@ -63,6 +35,34 @@
     "temp": 57,
     "sky": "Sunny",
     "wind": "SE 5 mph"
+   },
+   {
+    "time": "3 PM",
+    "icon": "sun",
+    "temp": 60,
+    "sky": "Mostly sunny",
+    "wind": "S 10 mph"
+   },
+   {
+    "time": "6 PM",
+    "icon": "pcloud",
+    "temp": 52,
+    "sky": "Partly cloudy",
+    "wind": "SE 5 mph"
+   },
+   {
+    "time": "9 PM",
+    "icon": "moon",
+    "temp": 46,
+    "sky": "Mostly clear",
+    "wind": "SE 5 mph"
+   },
+   {
+    "time": "6 AM Tue",
+    "icon": "moon",
+    "temp": 41,
+    "sky": "Mostly clear",
+    "wind": "S 10 mph"
    }
   ],
   "days": [
@@ -70,7 +70,7 @@
     "day": "Mon",
     "icon": "sun",
     "hi": 60,
-    "lo": 41,
+    "lo": 40,
     "flag": true,
     "text": "Sunny after a chilly start. Light winds."
    },
@@ -78,28 +78,28 @@
     "day": "Tue",
     "icon": "sun",
     "hi": 68,
-    "lo": 55,
-    "text": "Sunny and milder. South winds 10 to 15 mph, gusts to 25."
+    "lo": 52,
+    "text": "Sunny and milder. South winds 10 to 15 mph."
    },
    {
     "day": "Wed",
     "icon": "pcloud",
     "hi": 72,
-    "lo": 60,
-    "text": "Partly sunny and warm. A slight chance of showers late at night."
+    "lo": 57,
+    "text": "Partly sunny and warm. Clouds increase at night."
    },
    {
     "day": "Thu",
     "icon": "storm",
     "hi": 72,
-    "lo": 55,
-    "text": "Showers and thunderstorms likely. A few storms could be severe."
+    "lo": 57,
+    "text": "Showers and thunderstorms. A few storms could be strong to severe."
    },
    {
     "day": "Fri",
     "icon": "sun",
-    "hi": 67,
-    "lo": 47,
+    "hi": 69,
+    "lo": 48,
     "text": "Sunny and pleasant behind the storms."
    }
   ],
@@ -107,12 +107,12 @@
    {
     "k": "Severe storms",
     "v": "Thursday, Level 2 of 5",
-    "p": "SPC has a 15 percent severe area from East Texas into Louisiana; higher chances south of I-30"
+    "p": "SPC has a 15 percent severe area from East Texas into Louisiana; damaging winds and a tornado or two possible"
    },
    {
     "k": "Power",
     "v": "Normal",
-    "p": "About 4,300 out statewide, none notable in Smith or nearby counties"
+    "p": "About 4,200 out statewide, mostly in Dallas County; none notable in Smith or nearby counties"
    },
    {
     "k": "School closings",
@@ -120,30 +120,30 @@
     "p": "No closings listed"
    },
    {
-    "k": "Frost",
-    "v": "Patchy, early Monday",
-    "p": "Rural low spots could touch freezing at sunrise; in town mid to upper 30s"
+    "k": "Drought",
+    "v": "Severe",
+    "p": "Thursday's rain should help. Smith County is not under a burn ban"
    }
   ],
   "panels": [
    {
-    "kicker": "Tonight",
-    "title": "Coolest morning of the week",
+    "kicker": "This week",
+    "title": "Sunny and warming",
     "paras": [
-     "The Wind Advisory ended at 6 PM and winds go nearly calm overnight. NWS Shreveport has a low near 34 for the Tyler area, and the HRRR, RRFS and NBM models show 33 to 37.",
-     "Rural valleys and creek bottoms can run a few degrees colder on clear, calm nights, so patchy frost is possible by sunrise. Cover tender plants."
+     "Clear skies and light winds let temperatures fall to the low to mid 30s early this morning, with Tyler's airport near 32. Highs reach about 60 this afternoon.",
+     "South winds return tonight and Tuesday, so lows stay near 40 tonight and in the 50s by midweek. Highs climb to the upper 60s Tuesday and low 70s Wednesday."
     ]
    },
    {
     "kicker": "Thursday",
     "title": "Rain and a few strong storms",
     "paras": [
-     "An upper-level low crosses the Southern Plains Thursday. Moisture returns Tuesday and Wednesday, and showers and thunderstorms become likely Thursday and Thursday night. NWS Shreveport has a Level 2 of 5 severe risk for the area, with damaging winds and a tornado or two possible, and higher odds south of I-30.",
-     "Most global models show about half an inch to an inch and a half of rain in the Tyler area. Locally heavy rain could cause some flooding in poor drainage areas. Timing will be refined over the next few days."
+     "A deep upper-level low moves from the Four Corners across the Southern Plains Thursday. Gulf moisture returns Wednesday, and showers and thunderstorms become widespread Thursday, ending by early Friday. SPC has a 15 percent severe area from East Texas into Louisiana, with damaging winds and a tornado or two possible if the air destabilizes enough.",
+     "NWS Shreveport expects half an inch to more than an inch of rain. Timing will be refined as the high-resolution models come into range Wednesday."
     ]
    }
   ],
-  "sources": "NWS Shreveport forecast, discussion and social posts, NOAA Storm Prediction Center, NOAA Climate Prediction Center, Tyler airport observations, Smith County WeatherSTEM, PowerOutage.us, Texas A&M Forest Service, KLTV closings, Open-Meteo model data (HRRR, RRFS, NBM, ECMWF, GFS, Canadian, ICON, UKMO).",
+  "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth discussion, NOAA Storm Prediction Center, NOAA Climate Prediction Center, Tyler airport observations, PowerOutage.us, Texas A&M Forest Service, KLTV closings, Open-Meteo model data (HRRR, RRFS, NBM, ECMWF, GFS, Canadian, ICON, UKMO).",
   "days_note": "High / low the next morning",
   "tables": [
    {
@@ -157,86 +157,86 @@
     "rows": [
      [
       {
-       "name": "Monday",
-       "sub": "clear and calm"
-      },
-      "34–37°",
-      "31–34°"
-     ],
-     [
-      {
        "name": "Tuesday",
-       "sub": "milder, light south wind"
+       "sub": "mostly clear, light south wind"
       },
-      "40–44°",
+      "40–43°",
       "36–40°"
      ],
      [
       {
        "name": "Wednesday",
-       "sub": "breezy and humid"
+       "sub": "clouds return"
       },
-      "53–57°",
-      "50–54°"
+      "50–54°",
+      "48–52°"
      ],
      [
       {
        "name": "Thursday",
-       "sub": "clouds and showers"
+       "sub": "humid, showers developing"
       },
-      "58–62°",
-      "56–60°"
+      "55–59°",
+      "54–58°"
      ],
      [
       {
        "name": "Friday",
        "sub": "after the storms"
       },
-      "53–57°",
-      "50–54°"
+      "55–58°",
+      "52–56°"
+     ],
+     [
+      {
+       "name": "Saturday",
+       "sub": "clear and cooler"
+      },
+      "46–50°",
+      "42–46°"
      ]
     ],
     "key_rows": [
      0
     ],
-    "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek and river bottoms and open fields, which can run several degrees colder on calm, clear nights. Monday morning is the coolest of the next five."
+    "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek and river bottoms and open fields, which can run several degrees colder on calm, clear nights. No more freezing mornings are expected this week."
    }
   ],
-  "hi_label": "High Monday",
+  "hi_label": "High today",
   "lo_label": "Low tonight",
-  "hourly_title": "Tonight and Monday"
+  "hourly_title": "Today and tonight"
  },
  "nm": {
-  "date_label": "Sunday, Nov 29, 2026",
-  "issued": "6:30 PM MST",
+  "date_label": "Monday, Nov 30, 2026",
+  "issued": "5:45 AM MST",
   "chips": [
    {
-    "text": "Dry and mild Mon and Tue",
+    "text": "Sunny and breezy today, mild Tue",
     "kind": ""
    },
    {
-    "text": "Rain and mountain snow late Tue night to Thu",
+    "text": "Rain and mountain snow Wed to Thu",
     "kind": "watch"
    },
    {
-    "text": "Winter Weather Advisories likely for the northern mountains",
+    "text": "Advisory-level snow possible in the northern mountains",
     "kind": "watch"
    }
   ],
   "hero": [
    {
     "style": "big-cold",
-    "value": "25°",
+    "value": "23°",
     "label": "Angel Fire|tonight's forecast low"
    },
    {
     "style": "side",
     "value": "Wed–Thu",
-    "label": "Mountain snow|advisories likely"
+    "label": "Mountain snow|advisories possible"
    }
   ],
-  "headline": "Quiet and mild to start the week. A Pacific storm brings soaking rain and mountain snow late Tuesday night through Thursday.",
-  "summary": "A low-amplitude ridge keeps skies mostly clear tonight and Monday, with breezy west winds east of the central mountain chain Monday afternoon and highs 5 to 15 degrees above average. Moisture increases Tuesday ahead of a Pacific low. Rain and mountain snow spread across northern New Mexico late Tuesday night and continue into Thursday. Snow levels start high, near 8,500 to 9,000 feet, then fall to around 7,250 feet Thursday morning, when snow could reach Taos, Los Alamos and Santa Fe. NWS Albuquerque expects Winter Weather Advisories for the northern mountains. Another storm may bring wind, rain and mountain snow next weekend.",
+  "headline": "Dry and breezy today and Tuesday. A Pacific storm brings soaking rain and mountain snow Wednesday into Thursday.",
+  "summary": "High clouds stream overhead today with breezy to windy west winds along the east slopes of the central mountains, and temperatures run mild. Clouds increase Tuesday as a Pacific low forms near Southern California. Rain and mountain snow spread across the state Wednesday, with moisture near record levels for late November. Snow levels start near 8,500 to 9,000 feet, then fall to about 7,250 to 7,500 feet Wednesday night into Thursday morning, which could affect the Thursday commute in mountain towns. NWS Albuquerque has the most confidence in advisory-level snow for the northern mountains, and snow and blowing snow are possible on Raton Pass Thursday. Another storm may bring wind, rain and mountain snow next weekend.",
   "town_cols": [
    "Mon high",
    "Mon night",
@@ -248,61 +248,61 @@
     "name": "Red River",
     "elev": "8,650 ft",
     "d1_hi": 42,
-    "n1_lo": 23,
+    "n1_lo": 26,
     "pop": 0,
     "d2_hi": 44,
-    "n2_lo": 24
+    "n2_lo": 26
    },
    {
     "name": "Angel Fire",
     "elev": "8,400 ft",
-    "d1_hi": 45,
-    "n1_lo": 28,
+    "d1_hi": 48,
+    "n1_lo": 23,
     "pop": 0,
-    "d2_hi": 48,
-    "n2_lo": 28,
+    "d2_hi": 50,
+    "n2_lo": 23,
     "key": true
    },
    {
     "name": "Questa",
     "elev": "7,500 ft",
-    "d1_hi": 51,
-    "n1_lo": 28,
+    "d1_hi": 49,
+    "n1_lo": 30,
     "pop": 0,
-    "d2_hi": 52,
-    "n2_lo": 29
+    "d2_hi": 51,
+    "n2_lo": 32
    },
    {
     "name": "Chama",
     "elev": "7,900 ft",
-    "d1_hi": 47,
+    "d1_hi": 46,
     "n1_lo": 27,
-    "pop": 2,
+    "pop": 0,
     "d2_hi": 47,
     "n2_lo": 29
    },
    {
     "name": "Taos",
     "elev": "6,970 ft",
-    "d1_hi": 53,
-    "n1_lo": 30,
+    "d1_hi": 52,
+    "n1_lo": 27,
     "pop": 0,
-    "d2_hi": 54,
-    "n2_lo": 32
+    "d2_hi": 55,
+    "n2_lo": 29
    },
    {
     "name": "Mora",
     "elev": "7,200 ft",
-    "d1_hi": 56,
-    "n1_lo": 33,
+    "d1_hi": 55,
+    "n1_lo": 32,
     "pop": 0,
-    "d2_hi": 58,
-    "n2_lo": 29
+    "d2_hi": 59,
+    "n2_lo": 30
    },
    {
     "name": "Pecos",
     "elev": "6,900 ft",
-    "d1_hi": 55,
+    "d1_hi": 54,
     "n1_lo": 34,
     "pop": 0,
     "d2_hi": 57,
@@ -311,11 +311,11 @@
    {
     "name": "Los Alamos",
     "elev": "7,300 ft",
-    "d1_hi": 52,
-    "n1_lo": 34,
+    "d1_hi": 53,
+    "n1_lo": 36,
     "pop": 0,
-    "d2_hi": 53,
-    "n2_lo": 35
+    "d2_hi": 54,
+    "n2_lo": 37
    }
   ],
   "days": [
@@ -325,45 +325,45 @@
     "temp_text": "Mild",
     "temp_kind": "h",
     "flag": true,
-    "text": "Sunny and breezy, gusts 30 to 40 mph east of the central mountain chain."
+    "text": "Sunny with high clouds. Breezy to windy along the east slopes of the central mountains."
    },
    {
     "day": "Tue",
     "icon": "pcloud",
     "temp_text": "Mild",
     "temp_kind": "h",
-    "text": "Sunny, then increasing clouds. Snow showers begin in the high terrain late at night."
+    "text": "More clouds as Pacific moisture arrives. Mostly dry."
    },
    {
     "day": "Wed",
     "icon": "snow",
     "temp_text": "Rain/snow",
-    "text": "Rain and mountain snow, heaviest in the west. Snow level near 8,500 to 9,000 feet."
+    "text": "Widespread rain and high-elevation snow. Snow level near 8,500 to 9,000 feet."
    },
    {
     "day": "Thu",
     "icon": "snow",
     "temp_text": "Snow",
-    "text": "Snow levels fall to about 7,250 feet. Snow possible in Taos, Los Alamos and Santa Fe early."
+    "text": "Snow levels near 7,250 to 7,500 feet early. Snow and blowing snow possible on Raton Pass."
    },
    {
     "day": "Fri",
     "icon": "fog",
     "temp_text": "Cool",
-    "text": "Drying out. Morning fog possible in valleys."
+    "text": "Drier. Some valley fog possible in the morning."
    }
   ],
   "snowpack": [
    {
     "station": "Taos Powderhorn",
     "elev": "11,020 ft",
-    "depth": "15 in",
+    "depth": "14 in",
     "swe": "3.8 in"
    },
    {
     "station": "Gallegos Peak",
     "elev": "9,460 ft",
-    "depth": "7 in",
+    "depth": "8 in",
     "swe": "1.8 in"
    },
    {
@@ -379,13 +379,13 @@
     "swe": "0.8 in"
    }
   ],
-  "snow_note": "Start-of-day readings for Sunday. Slow melting during the dry week. Taos Powderhorn is about 115 percent of median water content and Gallegos Peak about 86 percent; Palo and Tolby run well below.",
+  "snow_note": "Start-of-day readings for Monday. Little change during the dry spell. Taos Powderhorn is near 100 percent of median water content and Gallegos Peak about 82 percent; Palo and Tolby run well below.",
   "ski_title": "Ski areas",
   "ski_col": "Status",
   "ski": [
    {
     "name": "Sipapu",
-    "status": "Open · 2 lifts · 14 in base",
+    "status": "Closed midweek · reopens Fri · 14 in base",
     "key": true
    },
    {
@@ -413,34 +413,34 @@
     "status": "~Dec 11"
    }
   ],
-  "ski_note": "No new snow in the last three days; Sipapu reports 1 inch in the past week and 15 for the season. Resort base depths include man-made snow. Dates with ~ are projected and may change.",
+  "ski_note": "Sipapu is closed for the midweek and reopens Friday, with 15 inches of snow for the season. Other resort statuses are from Sunday's reports. Resort base depths include man-made snow. Dates with ~ are projected and may change.",
   "panels": [
    {
     "kicker": "Mon–Tue",
-    "title": "Mild and breezy",
+    "title": "Dry and breezy",
     "paras": [
-     "Highs run 5 to 15 degrees above average Monday, warmest in the northeast with downslope winds. Gusts of 30 to 40 mph are expected along and just east of the central mountain chain Monday afternoon.",
-     "Tuesday stays mild as southwest flow increases and moisture begins to return."
+     "Westerly winds strengthen today, with the strongest gusts along and just east of the central mountain chain. Temperatures run mild with downslope warming east of the mountains.",
+     "Clouds increase Tuesday as a deep Pacific low forms near Southern California, but most areas stay dry."
     ]
    },
    {
     "kicker": "Wed–Thu",
     "title": "Soaking rain and mountain snow",
     "paras": [
-     "A Pacific low brings widespread rain and mountain snow late Tuesday night through Thursday. Moisture levels could challenge daily records Wednesday. NWS Albuquerque expects Winter Weather Advisories, with the best odds for 5 inches or more in the northern mountains.",
-     "Snow levels start near 8,500 to 9,000 feet and drop to around 7,250 feet Thursday morning. Expect winter driving in the mountains, including Raton Pass Thursday. Most models show about 1 to 3 inches near 9,000 feet, with more on the peaks."
+     "Rain and snow spread from west to east Wednesday. The heaviest rain is expected in the southwest mountains, where WPC has a Slight Risk of excessive rainfall. Burn scars and dry washes could see quick runoff.",
+     "Snow levels start near 8,500 to 9,000 feet and fall to about 7,250 to 7,500 feet Wednesday night. The northern mountains have the best odds for advisory-level snow. Expect winter driving on mountain highways Wednesday night and Thursday morning."
     ]
    },
    {
     "kicker": "Looking ahead",
-    "title": "Another storm next weekend",
+    "title": "Another storm this weekend",
     "paras": [
-     "Fog is possible in valleys Thursday night into Friday. Another Pacific system may bring wind, rain and mountain snow Saturday and Sunday, though models differ on details.",
-     "The Climate Prediction Center favors below-normal temperatures and above-normal precipitation for New Mexico Dec 6 to 12. El Niño is strong to very strong."
+     "Fog is possible Thursday night into Friday morning. Another Pacific trough may bring wind, rain and mountain snow as early as late Friday night or Saturday, though models still differ on timing.",
+     "El Niño remains very strong. The Climate Prediction Center favored above-normal precipitation for New Mexico in early to mid December."
     ]
    }
   ],
-  "sources": "NWS Albuquerque forecast and discussion, NRCS SNOTEL, NMRoads, OnTheSnow, Sipapu snow report, OpenSnow, NOAA Climate Prediction Center, Open-Meteo model data (NBM, ECMWF, GFS, Canadian).",
+  "sources": "NWS Albuquerque forecast and discussion, NRCS SNOTEL, NMRoads, Sipapu snow report, OnTheSnow (Sunday), NOAA Climate Prediction Center, Open-Meteo model data (NBM, RRFS, ECMWF, GFS).",
   "town_title": "Mountain towns",
   "tables": [
    {
@@ -477,7 +477,7 @@
        "name": "I-40 east",
        "sub": "Texas line – Clines Corners – Albuquerque"
       },
-      "No weather issues listed; breezy Monday afternoon"
+      "No weather issues listed"
      ],
      [
       {
@@ -497,7 +497,7 @@
     "key_rows": [
      5
     ],
-    "note": "NMRoads lists no closures, snow or ice on I-25, I-40 or the mountain highways tonight. Plan for snow-covered mountain roads Wednesday night and Thursday, and check nmroads.com before leaving."
+    "note": "NMRoads lists no closures, snow or ice on I-25, I-40 or the mountain highways this morning. Plan for snow-covered mountain roads Wednesday night and Thursday, and check nmroads.com before leaving."
    }
   ]
  }
