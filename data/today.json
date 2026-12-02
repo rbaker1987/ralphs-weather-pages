@@ -110,14 +110,14 @@
         "p": "Tyler area in a Marginal Risk, with a Slight Risk just south. Damaging winds, isolated hail and a brief tornado possible"
       },
       {
-        "k": "Power",
-        "v": "Not checked",
-        "p": "PowerOutage.us could not be reached this morning. Overnight weather was quiet"
+        "k": "Thursday rain",
+        "v": "About 3/4 to 1 1/4 in.",
+        "p": "NWS grid has 0.5–0.75 in.; its discussion and the models point a little higher. Mainly late morning into evening"
       },
       {
-        "k": "School closings",
-        "v": "None",
-        "p": "No closings listed"
+        "k": "Weekend storms",
+        "v": "Sat night – Sun",
+        "p": "SPC 15 percent severe area includes the Tyler area. Strong cold front follows Sunday, with highs in the 50s Mon and Tue"
       },
       {
         "k": "Drought",
@@ -454,48 +454,48 @@
               "name": "I-25 north",
               "sub": "Raton Pass – Las Vegas"
             },
-            "No weather issues listed this morning"
+            "Rain this afternoon and evening as the front passes. Snow showers possible on Raton Pass tonight as snow levels fall; watch for slick spots early Thursday."
           ],
           [
             {
               "name": "I-25 central",
               "sub": "Las Vegas – Santa Fe – Albuquerque"
             },
-            "No weather issues listed this morning"
+            "Rain at times today. Front reaches the Rio Grande Valley around midday; ponding possible in poor-drainage spots."
           ],
           [
             {
               "name": "I-25 south",
               "sub": "Albuquerque – Las Cruces"
             },
-            "No weather issues listed this morning"
+            "Rain today, heaviest west of the highway toward the Gila. Gusty winds near any isolated storms."
           ],
           [
             {
               "name": "I-40 east",
               "sub": "Texas line – Clines Corners – Albuquerque"
             },
-            "No weather issues listed this morning"
+            "Scattered, lighter rain this afternoon and evening as the front moves onto the eastern plains. Drier Thursday."
           ],
           [
             {
               "name": "I-40 west",
               "sub": "Albuquerque – Gallup – Arizona line"
             },
-            "No weather issues listed this morning"
+            "Rain and a brief wintry mix possible near Gallup this morning, then showers. Slick spots possible west of the Divide."
           ],
           [
             {
               "name": "Mountain highways",
               "sub": "NM-518, US-64, NM-434, NM-38, NM-75, NM-150, NM-68"
             },
-            "No NMRoads listings yet. Slick spots likely today and tonight with mountain snow."
+            "Snow above about 8,000 feet today and tonight, 2 to 4 inches above 9,500 feet. Slick spots likely on NM-518, US-64 and NM-434 tonight and Thursday morning."
           ]
         ],
         "key_rows": [
           5
         ],
-        "note": "NMRoads listed no closures, snow or ice on I-25, I-40 or the mountain highways early this morning, but conditions will change as today's storm moves through. Check nmroads.com before leaving."
+        "note": "NMRoads listed no closures or snow and ice on these routes early this morning. Conditions above are from the NWS Albuquerque forecast for today's storm. Check nmroads.com before leaving."
       }
     ]
   }
