@@ -454,48 +454,48 @@
               "name": "I-25 north",
               "sub": "Raton Pass – Las Vegas"
             },
-            "Rain this afternoon and evening as the front passes. Snow showers possible on Raton Pass tonight as snow levels fall; watch for slick spots early Thursday."
+            "Rain, snow tonight"
           ],
           [
             {
               "name": "I-25 central",
               "sub": "Las Vegas – Santa Fe – Albuquerque"
             },
-            "Rain at times today. Front reaches the Rio Grande Valley around midday; ponding possible in poor-drainage spots."
+            "Rain at times"
           ],
           [
             {
               "name": "I-25 south",
               "sub": "Albuquerque – Las Cruces"
             },
-            "Rain today, heaviest west of the highway toward the Gila. Gusty winds near any isolated storms."
+            "Rain today"
           ],
           [
             {
               "name": "I-40 east",
               "sub": "Texas line – Clines Corners – Albuquerque"
             },
-            "Scattered, lighter rain this afternoon and evening as the front moves onto the eastern plains. Drier Thursday."
+            "Light rain p.m."
           ],
           [
             {
               "name": "I-40 west",
               "sub": "Albuquerque – Gallup – Arizona line"
             },
-            "Rain and a brief wintry mix possible near Gallup this morning, then showers. Slick spots possible west of the Divide."
+            "Wintry mix a.m."
           ],
           [
             {
               "name": "Mountain highways",
               "sub": "NM-518, US-64, NM-434, NM-38, NM-75, NM-150, NM-68"
             },
-            "Snow above about 8,000 feet today and tonight, 2 to 4 inches above 9,500 feet. Slick spots likely on NM-518, US-64 and NM-434 tonight and Thursday morning."
+            "Snow above 8,000 ft"
           ]
         ],
         "key_rows": [
           5
         ],
-        "note": "NMRoads listed no closures or snow and ice on these routes early this morning. Conditions above are from the NWS Albuquerque forecast for today's storm. Check nmroads.com before leaving."
+        "note": "From the NWS Albuquerque forecast for today's storm. Raton Pass could see snow showers tonight as snow levels fall, and slick spots are possible near Gallup this morning. Expect 2 to 4 inches above 9,500 feet, with slick spots on NM-518, US-64 and NM-434 tonight and Thursday morning. NMRoads listed no closures early this morning; check nmroads.com before leaving."
       }
     ]
   }
