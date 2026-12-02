@@ -187,3 +187,13 @@ tr.key td:first-child{ box-shadow:inset 4px 0 0 var(--weather-accent) }
 @media (max-width:520px){ .day{ grid-template-columns:122px 26px 1fr; gap:4px 10px } .day b{ font-size:15px } }
 th,td{ white-space:normal; overflow-wrap:break-word }
 td.num{ white-space:nowrap }
+
+/* keep long chips and hourly words inside narrow phones (Dec 2026):
+   a chip wraps onto two lines only when it is wider than the screen,
+   and an hourly card can shrink below its longest word instead of widening the page */
+.chip{ white-space:normal; max-width:100% }
+.slot{ min-width:0; overflow-wrap:anywhere }
+@media (prefers-reduced-motion:reduce){
+  .slot,.card,.links a{ transition:none }
+  .slot:hover,.card:hover,.links a:hover{ transform:none }
+}
