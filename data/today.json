@@ -1,503 +1,505 @@
 {
- "east_texas": {
-  "date_label": "Friday, Dec 4, 2026",
-  "issued": "7:05 AM CST",
-  "chips": [
-   {
-    "text": "Morning fog, then warm",
-    "kind": ""
-   },
-   {
-    "text": "Severe storms Sat evening and night",
-    "kind": "watch"
-   },
-   {
-    "text": "Much cooler Sun–Tue",
-    "kind": ""
-   }
-  ],
-  "hi": 75,
-  "lo": 60,
-  "headline": "Fog this morning gives way to a sunny, warm afternoon. Severe storms are possible Saturday evening and Saturday night, with heavy rain, then a strong cold front brings much cooler weather Sunday.",
-  "summary": "A Dense Fog Advisory runs until 8 AM. Fog lifts by mid-morning and the afternoon is sunny and warm, with highs in the mid 70s. Fog returns late tonight into Saturday morning. Storms develop northwest of the area Saturday afternoon and move east Saturday evening and overnight. The Storm Prediction Center has an Enhanced Risk (Level 3 of 5) for Smith County, with damaging winds, a few tornadoes, some possibly strong, and heavy rain possible. A strong cold front clears the storms out early Sunday, and highs stay in the 50s Monday and Tuesday.",
-  "rain_note": "The Smith County gauge picked up 0.58 inch in the last 24 hours. NWS Shreveport expects 1 to 4 inches across the region this weekend, heaviest toward I-30. Model runs for the Tyler area are mostly near 1 to 2 inches, with isolated flooding possible Saturday night.",
-  "hourly": [
-   {
-    "time": "8 AM",
-    "icon": "fog",
-    "temp": 57,
-    "sky": "Dense fog",
-    "wind": "SW 5 mph"
-   },
-   {
-    "time": "Noon",
-    "icon": "sun",
-    "temp": 72,
-    "sky": "Sunny",
-    "wind": "SW 10 mph, gusts 15"
-   },
-   {
-    "time": "3 PM",
-    "icon": "sun",
-    "temp": 75,
-    "sky": "Sunny",
-    "wind": "SW 5–10 mph, gusts 17"
-   },
-   {
-    "time": "6 PM",
-    "icon": "moon",
-    "temp": 66,
-    "sky": "Mostly clear",
-    "wind": "Calm"
-   },
-   {
-    "time": "9 PM",
-    "icon": "fog",
-    "temp": 61,
-    "sky": "Fog forming",
-    "wind": "Calm"
-   },
-   {
-    "time": "6 AM Sat",
-    "icon": "fog",
-    "temp": 66,
-    "sky": "Fog, a stray shower, 20%",
-    "wind": "SE 5 mph"
-   }
-  ],
-  "days": [
-   {
-    "day": "Fri",
-    "icon": "sun",
-    "hi": 75,
-    "lo": 60,
-    "text": "Morning fog, then sunny and warm. Fog returns late tonight."
-   },
-   {
-    "day": "Sat",
-    "icon": "storm",
-    "hi": 75,
-    "lo": 64,
-    "flag": true,
-    "text": "Fog and a few showers early, then storms Sat evening and night. Some could be severe."
-   },
-   {
-    "day": "Sun",
-    "icon": "rain",
-    "hi": 69,
-    "lo": 43,
-    "text": "Showers end in the morning, then sunny, breezy and cooler."
-   },
-   {
-    "day": "Mon",
-    "icon": "sun",
-    "hi": 55,
-    "lo": 37,
-    "text": "Mostly sunny and much cooler."
-   },
-   {
-    "day": "Tue",
-    "icon": "pcloud",
-    "hi": 55,
-    "lo": 38,
-    "text": "Mostly sunny, clouds increase at night. Showers possible Wed."
-   }
-  ],
-  "facts": [
-   {
-    "k": "Severe storms",
-    "v": "Sat night, Level 3 of 5",
-    "p": "Enhanced Risk for Smith County Saturday evening and night. Damaging winds, a few tornadoes and heavy rain possible"
-   },
-   {
-    "k": "Power",
-    "v": "No notable outages",
-    "p": "About 3,400 customers out statewide, mostly in Henderson County, none of note in Smith County"
-   },
-   {
-    "k": "School closings",
-    "v": "None listed",
-    "p": "No closings or delays on the KLTV list this morning"
-   },
-   {
-    "k": "Flooding",
-    "v": "Isolated risk Sat night",
-    "p": "1 to 4 inches possible across the region, heaviest toward I-30"
-   }
-  ],
-  "panels": [
-   {
-    "kicker": "Today",
-    "title": "Fog, then warm sunshine",
-    "paras": [
-     "Dense fog lifts by mid-morning. The afternoon is sunny with highs in the mid 70s and a light southwest breeze.",
-     "Fog forms again late tonight. Take it slow on early drives Saturday."
+  "east_texas": {
+    "date_label": "Saturday, Dec 5, 2026",
+    "issued": "6:45 AM CST",
+    "chips": [
+      {
+        "text": "Dense fog until 9 AM",
+        "kind": ""
+      },
+      {
+        "text": "Severe storms this afternoon and tonight",
+        "kind": "watch"
+      },
+      {
+        "text": "Much cooler Sun–Tue",
+        "kind": ""
+      }
+    ],
+    "hi": 76,
+    "lo": 62,
+    "headline": "Fog this morning, then showers and storms. Strong to severe storms are likely this afternoon and tonight, with a line of storms overnight. Much cooler weather follows Sunday.",
+    "summary": "A Dense Fog Advisory runs until 9 AM. Scattered showers and storms arrive late this morning and continue this afternoon, when isolated storms could rotate. A line of storms moves through mainly between 9 PM and 3 AM, with damaging winds the main threat and a few tornadoes possible. The Storm Prediction Center has a Slight Risk (Level 2 of 5) for the Tyler area and an Enhanced Risk (Level 3 of 5) just to the north toward I-30. Storms clear out early Sunday, and highs stay in the 50s Monday and Tuesday.",
+    "rain_note": "The Smith County gauge was dry in the last 24 hours. NWS Shreveport expects a quarter to half inch tonight here and 1 to 3 inches across the region, heaviest near and north of I-30. Model runs for the Tyler area range from about 0.1 to 1 inch.",
+    "hourly": [
+      {
+        "time": "8 AM",
+        "icon": "fog",
+        "temp": 65,
+        "sky": "Dense fog, 34%",
+        "wind": "SE 5 mph"
+      },
+      {
+        "time": "Noon",
+        "icon": "storm",
+        "temp": 73,
+        "sky": "Showers and storms, 80%",
+        "wind": "S 10 mph, gusts 15"
+      },
+      {
+        "time": "3 PM",
+        "icon": "storm",
+        "temp": 75,
+        "sky": "Storms likely, 59%",
+        "wind": "SE 10 mph, gusts 15"
+      },
+      {
+        "time": "6 PM",
+        "icon": "storm",
+        "temp": 71,
+        "sky": "Storms likely, 59%",
+        "wind": "SE 10 mph, gusts 20"
+      },
+      {
+        "time": "9 PM",
+        "icon": "storm",
+        "temp": 70,
+        "sky": "Storms, some severe, 85%",
+        "wind": "S 15 mph, gusts 22"
+      },
+      {
+        "time": "6 AM Sun",
+        "icon": "cloud",
+        "temp": 64,
+        "sky": "Clearing, 21%",
+        "wind": "SW 15 mph"
+      }
+    ],
+    "days": [
+      {
+        "day": "Sat",
+        "icon": "storm",
+        "hi": 76,
+        "lo": 62,
+        "flag": true,
+        "text": "Morning fog, then storms. Some severe this afternoon and tonight."
+      },
+      {
+        "day": "Sun",
+        "icon": "sun",
+        "hi": 69,
+        "lo": 44,
+        "text": "Early showers end, then sunny and breezy. West gusts to 25 mph."
+      },
+      {
+        "day": "Mon",
+        "icon": "pcloud",
+        "hi": 55,
+        "lo": 36,
+        "text": "Partly sunny and much cooler."
+      },
+      {
+        "day": "Tue",
+        "icon": "sun",
+        "hi": 56,
+        "lo": 36,
+        "text": "Mostly sunny and cool."
+      },
+      {
+        "day": "Wed",
+        "icon": "cloud",
+        "hi": 54,
+        "lo": 33,
+        "text": "Partly sunny, a slight chance of showers."
+      }
+    ],
+    "facts": [
+      {
+        "k": "Severe storms",
+        "v": "Today and tonight, Level 2 of 5",
+        "p": "Slight Risk for the Tyler area, Enhanced Risk just north toward I-30. Damaging winds, a few tornadoes and hail possible"
+      },
+      {
+        "k": "Power",
+        "v": "Not checked today",
+        "p": "The outage map was not reachable this morning"
+      },
+      {
+        "k": "School closings",
+        "v": "None (weekend)",
+        "p": "No school today"
+      },
+      {
+        "k": "Flooding",
+        "v": "Isolated risk tonight",
+        "p": "1 to 3 inches possible across the region, heaviest near and north of I-30"
+      }
+    ],
+    "panels": [
+      {
+        "kicker": "Today",
+        "title": "Fog, then storms",
+        "paras": [
+          "Dense fog lifts by mid-morning. Showers and storms spread in late this morning and continue this afternoon. A few afternoon storms could be severe, with a brief tornado possible.",
+          "Highs reach the mid 70s with a south to southeast breeze."
+        ]
+      },
+      {
+        "kicker": "Tonight",
+        "title": "A line of strong storms",
+        "paras": [
+          "A line of storms moves through mainly between 9 PM and 3 AM. Damaging winds are the main threat, and a few tornadoes are possible, especially north of I-20.",
+          "Have more than one way to get warnings while you sleep. Storms end early Sunday and the week ahead is much cooler."
+        ]
+      }
+    ],
+    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, NOAA Storm Prediction Center, NOAA Climate Prediction Center, Smith County WeatherSTEM, Texas A&M Forest Service, KLTV, Open-Meteo model data (HRRR, RRFS, NBM, ECMWF, GFS, Canadian, AIFS).",
+    "days_note": "High / low the next morning",
+    "tables": [
+      {
+        "kicker": "Morning lows",
+        "title": "How cold each morning gets",
+        "cols": [
+          "Morning",
+          "In town",
+          "Low spots"
+        ],
+        "rows": [
+          [
+            {
+              "name": "Sunday",
+              "sub": "after the storms"
+            },
+            "62–64°",
+            "60–63°"
+          ],
+          [
+            {
+              "name": "Monday",
+              "sub": "behind the cold front"
+            },
+            "43–46°",
+            "39–43°"
+          ],
+          [
+            {
+              "name": "Tuesday",
+              "sub": "clear and calm"
+            },
+            "36–39°",
+            "32–36°"
+          ],
+          [
+            {
+              "name": "Wednesday",
+              "sub": "clouds increasing"
+            },
+            "36–39°",
+            "33–37°"
+          ],
+          [
+            {
+              "name": "Thursday",
+              "sub": "clearing"
+            },
+            "33–36°",
+            "29–33°"
+          ]
+        ],
+        "key_rows": [
+          2,
+          4
+        ],
+        "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek bottoms and open fields, which can run several degrees colder on calm, clear nights. Patchy frost is possible in rural low spots Tuesday and Thursday mornings."
+      }
+    ],
+    "hi_label": "High today",
+    "lo_label": "Low tonight",
+    "hourly_title": "Today and tonight"
+  },
+  "nm": {
+    "date_label": "Saturday, Dec 5, 2026",
+    "issued": "6:45 AM MST",
+    "chips": [
+      {
+        "text": "Snow today, 1–3 in above 7,000 ft",
+        "kind": "watch"
+      },
+      {
+        "text": "High Wind Watch NE NM Sun",
+        "kind": "watch"
+      },
+      {
+        "text": "Single digits Sun night",
+        "kind": "watch"
+      }
+    ],
+    "hero": [
+      {
+        "style": "big-cold",
+        "value": "17 in",
+        "label": "Taos Powderhorn|snow depth, 93% of median water"
+      },
+      {
+        "style": "side",
+        "value": "1–3 in",
+        "label": "Snow Saturday|above 7,000 ft"
+      }
+    ],
+    "headline": "A band of rain and snow crosses northern New Mexico today with 1 to 3 inches above 7,000 feet. Strong winds hit the northeast Sunday morning, then the coldest night of the season so far.",
+    "summary": "A Pacific cold front brings rain and snow from west to east today, reaching the Rio Grande Valley around midday. NWS Albuquerque expects 1 to 3 inches above 7,000 feet, locally up to 4. A backdoor front early Sunday brings north winds gusting 50 to 60 mph and more snow from Raton Pass to Capulin, where a High Wind Watch is in effect. Skies clear Sunday night with single-digit lows in the northern mountains, colder in high valleys. It stays cold through midweek.",
+    "town_cols": [
+      "Sat high",
+      "Sat night",
+      "Sun high",
+      "Sun night"
+    ],
+    "towns": [
+      {
+        "name": "Red River",
+        "elev": "8,650 ft",
+        "d1_hi": 31,
+        "n1_lo": 12,
+        "pop": 10,
+        "d2_hi": 29,
+        "n2_lo": 9
+      },
+      {
+        "name": "Angel Fire",
+        "elev": "8,400 ft",
+        "d1_hi": 37,
+        "n1_lo": 7,
+        "pop": 10,
+        "d2_hi": 35,
+        "n2_lo": 5,
+        "key": true
+      },
+      {
+        "name": "Questa",
+        "elev": "7,500 ft",
+        "d1_hi": 38,
+        "n1_lo": 17,
+        "pop": 10,
+        "d2_hi": 36,
+        "n2_lo": 16
+      },
+      {
+        "name": "Chama",
+        "elev": "7,900 ft",
+        "d1_hi": 33,
+        "n1_lo": 10,
+        "pop": 5,
+        "d2_hi": 35,
+        "n2_lo": 11
+      },
+      {
+        "name": "Taos",
+        "elev": "6,970 ft",
+        "d1_hi": 41,
+        "n1_lo": 14,
+        "pop": 5,
+        "d2_hi": 40,
+        "n2_lo": 13
+      },
+      {
+        "name": "Mora",
+        "elev": "7,200 ft",
+        "d1_hi": 46,
+        "n1_lo": 18,
+        "pop": 10,
+        "d2_hi": 41,
+        "n2_lo": 13
+      },
+      {
+        "name": "Pecos",
+        "elev": "6,900 ft",
+        "d1_hi": 44,
+        "n1_lo": 19,
+        "pop": 5,
+        "d2_hi": 42,
+        "n2_lo": 15
+      },
+      {
+        "name": "Los Alamos",
+        "elev": "7,300 ft",
+        "d1_hi": 40,
+        "n1_lo": 21,
+        "pop": 0,
+        "d2_hi": 39,
+        "n2_lo": 21
+      }
+    ],
+    "days": [
+      {
+        "day": "Sat",
+        "icon": "snow",
+        "temp_text": "Snow",
+        "flag": true,
+        "text": "Rain and snow band. 1 to 3 inches above 7,000 ft. Slick roads."
+      },
+      {
+        "day": "Sun",
+        "icon": "wind",
+        "temp_text": "Cold, windy NE",
+        "text": "Gusts 50–60 mph and snow near Raton Pass early, then sunny and cold."
+      },
+      {
+        "day": "Mon",
+        "icon": "sun",
+        "temp_text": "Very cold",
+        "text": "Sunny. Single-digit lows in the northern mountains Sun night."
+      },
+      {
+        "day": "Tue",
+        "icon": "pcloud",
+        "temp_text": "Cold",
+        "text": "A weak system crosses the south. Little or no accumulation."
+      },
+      {
+        "day": "Wed",
+        "icon": "sun",
+        "temp_text": "Cold",
+        "text": "Mostly sunny and below normal. Slow warmup late week."
+      }
+    ],
+    "snowpack": [
+      {
+        "station": "Taos Powderhorn",
+        "elev": "11,020 ft",
+        "depth": "17 in",
+        "swe": "4.3 in"
+      },
+      {
+        "station": "Gallegos Peak",
+        "elev": "9,460 ft",
+        "depth": "9 in",
+        "swe": "2.1 in"
+      },
+      {
+        "station": "Palo",
+        "elev": "9,330 ft",
+        "depth": "0 in",
+        "swe": "0.3 in"
+      },
+      {
+        "station": "Tolby",
+        "elev": "10,210 ft",
+        "depth": "2 in",
+        "swe": "0.9 in"
+      }
+    ],
+    "snow_note": "Start-of-day readings for Saturday, before today's snow. The west side of the range near Taos holds the deepest snow, while the east side near Palo and Tolby is thin.",
+    "ski_title": "Ski areas",
+    "ski_col": "Status",
+    "ski": [
+      {
+        "name": "Sipapu",
+        "status": "Open · 3 of 6 lifts · 14 in base · 1 in last 72 hrs",
+        "key": true
+      },
+      {
+        "name": "Taos Ski Valley",
+        "status": "Open · 4 of 13 lifts · 18 in base"
+      },
+      {
+        "name": "Ski Santa Fe",
+        "status": "Open · 3 of 7 lifts"
+      },
+      {
+        "name": "Pajarito",
+        "status": "Temporarily closed · 12 in base"
+      },
+      {
+        "name": "Red River",
+        "status": "Temporarily closed · 10–16 in base"
+      },
+      {
+        "name": "Ski Apache",
+        "status": "Listed temporarily closed"
+      },
+      {
+        "name": "Angel Fire",
+        "status": "~Dec 11"
+      }
+    ],
+    "ski_note": "Statuses from the Sipapu snow report and the latest OnTheSnow listing. Resort base depths include man-made snow. Dates with ~ are projected and may change.",
+    "panels": [
+      {
+        "kicker": "Today",
+        "title": "Rain and snow with a cold front",
+        "paras": [
+          "Snow showers in the morning turn to a band of rain and snow from late morning into the afternoon. Snow levels fall through the day.",
+          "Most areas above 7,000 feet see 1 to 3 inches. Temperatures fall in the afternoon, and west winds pick up tonight east of the central mountains."
+        ]
+      },
+      {
+        "kicker": "Sunday",
+        "title": "Wind and snow in the northeast",
+        "paras": [
+          "A backdoor front early Sunday brings north winds gusting 50 to 60 mph to northeast New Mexico, with 1 to 3 inches of snow on Raton Ridge.",
+          "Blowing snow can make travel dangerous on I-25 at Raton Pass and US-64/87 near Capulin until about noon."
+        ]
+      },
+      {
+        "kicker": "Looking ahead",
+        "title": "Deep cold, then a slow warmup",
+        "paras": [
+          "Sunday night looks like the coldest of the season so far, with single digits in the northern mountains. High valleys like Angel Fire and Red River can run colder than forecast on clear, calm nights with fresh snow.",
+          "Temperatures stay below normal through midweek, then trend upward late in the week."
+        ]
+      }
+    ],
+    "sources": "NWS Albuquerque forecast and discussion, NRCS SNOTEL, NMRoads, Angel Fire airport observations, Sipapu snow report, OnTheSnow, NOAA Climate Prediction Center, Open-Meteo model data (HRRR, NBM, ECMWF, GFS).",
+    "town_title": "Mountain towns",
+    "tables": [
+      {
+        "kicker": "Travel",
+        "title": "Travel routes",
+        "cols": [
+          "Route",
+          "Conditions"
+        ],
+        "rows": [
+          [
+            {
+              "name": "I-25 north",
+              "sub": "Raton Pass – Las Vegas"
+            },
+            "No reports now · wind and snow near Raton Pass early Sun"
+          ],
+          [
+            {
+              "name": "I-25 central",
+              "sub": "Las Vegas – Santa Fe – Albuquerque"
+            },
+            "No reported issues · rain and snow this afternoon"
+          ],
+          [
+            {
+              "name": "I-25 south",
+              "sub": "Albuquerque – Las Cruces"
+            },
+            "No reported issues"
+          ],
+          [
+            {
+              "name": "I-40 east",
+              "sub": "Texas line – Clines Corners – Albuquerque"
+            },
+            "No reported issues"
+          ],
+          [
+            {
+              "name": "I-40 west",
+              "sub": "Albuquerque – Gallup – Arizona line"
+            },
+            "Snow packed and icy, Iyanbito to Thoreau"
+          ],
+          [
+            {
+              "name": "Mountain highways",
+              "sub": "NM-518, US-64, NM-434, NM-38, NM-75, NM-150, NM-68"
+            },
+            "No reported issues · snow packed around Tres Piedras on US-64"
+          ]
+        ],
+        "key_rows": [
+          0,
+          4,
+          5
+        ],
+        "note": "NMRoads this morning lists snow packed, icy roads on I-40 between Iyanbito and Thoreau and around Tres Piedras, Gallina and Dulce. No closures. Expect slick roads as snow moves east today, and dangerous wind and blowing snow near Raton Pass early Sunday. Check nmroads.com before leaving."
+      }
     ]
-   },
-   {
-    "kicker": "Saturday night",
-    "title": "Severe storms and heavy rain",
-    "paras": [
-     "Storms form northwest of the area late Saturday afternoon and move east through the evening and overnight. Strong wind shear means any storm could produce damaging winds or a tornado.",
-     "Have more than one way to get warnings, especially after bedtime. A strong cold front ends the storms early Sunday, and the week ahead is much cooler."
-    ]
-   }
-  ],
-  "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, NOAA Storm Prediction Center, NOAA Climate Prediction Center, Smith County WeatherSTEM, Texas A&M Forest Service, PowerOutage.us, KLTV, Open-Meteo model data (HRRR, RRFS, NBM, ECMWF, GFS, Canadian, ICON, UKMO, AIFS).",
-  "days_note": "High / low the next morning",
-  "tables": [
-   {
-    "kicker": "Morning lows",
-    "title": "How cold each morning gets",
-    "cols": [
-     "Morning",
-     "In town",
-     "Low spots"
-    ],
-    "rows": [
-     [
-      {
-       "name": "Saturday",
-       "sub": "fog, humid"
-      },
-      "60–62°",
-      "58–61°"
-     ],
-     [
-      {
-       "name": "Sunday",
-       "sub": "storms overnight"
-      },
-      "63–65°",
-      "61–64°"
-     ],
-     [
-      {
-       "name": "Monday",
-       "sub": "behind the cold front"
-      },
-      "42–45°",
-      "38–42°"
-     ],
-     [
-      {
-       "name": "Tuesday",
-       "sub": "clear and calm"
-      },
-      "36–39°",
-      "32–36°"
-     ],
-     [
-      {
-       "name": "Wednesday",
-       "sub": "clouds increasing"
-      },
-      "37–40°",
-      "34–38°"
-     ]
-    ],
-    "key_rows": [
-     3
-    ],
-    "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek and river bottoms and open fields, which can run several degrees colder on calm, clear nights. Patchy frost is possible in rural low spots Tuesday morning."
-   }
-  ],
-  "hi_label": "High today",
-  "lo_label": "Low tonight",
-  "hourly_title": "Today and tonight"
- },
- "nm": {
-  "date_label": "Friday, Dec 4, 2026",
-  "issued": "6:10 AM MST",
-  "chips": [
-   {
-    "text": "Dry and chilly today",
-    "kind": ""
-   },
-   {
-    "text": "Snow Saturday, 1–3 in",
-    "kind": "watch"
-   },
-   {
-    "text": "Coldest nights of the season Sat–Sun",
-    "kind": "watch"
-   }
-  ],
-  "hero": [
-   {
-    "style": "big-cold",
-    "value": "17 in",
-    "label": "Taos Powderhorn|snow depth, 93% of median water"
-   },
-   {
-    "style": "side",
-    "value": "1–3 in",
-    "label": "Snow Saturday|above 7,000 ft"
-   }
-  ],
-  "headline": "A quiet, chilly Friday. Snow returns Saturday with 1 to 3 inches above 7,000 feet, then very strong winds hit the northeast and the coldest nights of the season follow.",
-  "summary": "Friday is partly sunny and chilly, with showers reaching the northwest late. A Pacific cold front brings a band of rain and snow Saturday, with snow levels near 7,500 feet falling to 6,000 to 6,500 feet by afternoon. NWS Albuquerque expects 1 to 3 inches above 7,000 feet, locally more in the Tusas Mountains, and under 0.2 inch of rain lower down. A backdoor front Sunday morning brings gusts over 50 mph to northeast New Mexico, with 1 to 3 inches of snow possible from Raton Pass to near Capulin. Sunday night looks like the coldest of the season so far, with single digits in the northern mountains.",
-  "town_cols": [
-   "Fri high",
-   "Fri night",
-   "Sat high",
-   "Sat night"
-  ],
-  "towns": [
-   {
-    "name": "Red River",
-    "elev": "8,650 ft",
-    "d1_hi": 37,
-    "n1_lo": 22,
-    "pop": 0,
-    "d2_hi": 33,
-    "n2_lo": 12
-   },
-   {
-    "name": "Angel Fire",
-    "elev": "8,400 ft",
-    "d1_hi": 42,
-    "n1_lo": 18,
-    "pop": 5,
-    "d2_hi": 39,
-    "n2_lo": 9,
-    "key": true
-   },
-   {
-    "name": "Questa",
-    "elev": "7,500 ft",
-    "d1_hi": 44,
-    "n1_lo": 28,
-    "pop": 10,
-    "d2_hi": 40,
-    "n2_lo": 17
-   },
-   {
-    "name": "Chama",
-    "elev": "7,900 ft",
-    "d1_hi": 39,
-    "n1_lo": 25,
-    "pop": 60,
-    "d2_hi": 34,
-    "n2_lo": 12
-   },
-   {
-    "name": "Taos",
-    "elev": "6,970 ft",
-    "d1_hi": 47,
-    "n1_lo": 26,
-    "pop": 10,
-    "d2_hi": 43,
-    "n2_lo": 15
-   },
-   {
-    "name": "Mora",
-    "elev": "7,200 ft",
-    "d1_hi": 52,
-    "n1_lo": 24,
-    "pop": 0,
-    "d2_hi": 46,
-    "n2_lo": 19
-   },
-   {
-    "name": "Pecos",
-    "elev": "6,900 ft",
-    "d1_hi": 48,
-    "n1_lo": 28,
-    "pop": 0,
-    "d2_hi": 44,
-    "n2_lo": 19
-   },
-   {
-    "name": "Los Alamos",
-    "elev": "7,300 ft",
-    "d1_hi": 46,
-    "n1_lo": 32,
-    "pop": 10,
-    "d2_hi": 41,
-    "n2_lo": 22
-   }
-  ],
-  "days": [
-   {
-    "day": "Fri",
-    "icon": "pcloud",
-    "temp_text": "Chilly",
-    "text": "Partly sunny and quiet. Showers reach the northwest late."
-   },
-   {
-    "day": "Sat",
-    "icon": "snow",
-    "temp_text": "Snow",
-    "flag": true,
-    "text": "Band of rain and snow. 1 to 3 inches above 7,000 ft. Slick roads."
-   },
-   {
-    "day": "Sun",
-    "icon": "wind",
-    "temp_text": "Cold, windy",
-    "text": "Gusts over 50 mph and snow near Raton Pass early, then sunny and cold."
-   },
-   {
-    "day": "Mon",
-    "icon": "sun",
-    "temp_text": "Very cold",
-    "text": "Mostly sunny. Single-digit lows in the northern mountains Sun night."
-   },
-   {
-    "day": "Tue",
-    "icon": "pcloud",
-    "temp_text": "Cold",
-    "text": "A weak system crosses the south. Light snow showers possible, little accumulation."
-   }
-  ],
-  "snowpack": [
-   {
-    "station": "Taos Powderhorn",
-    "elev": "11,020 ft",
-    "depth": "17 in",
-    "swe": "4.3 in"
-   },
-   {
-    "station": "Gallegos Peak",
-    "elev": "9,460 ft",
-    "depth": "9 in",
-    "swe": "2.1 in"
-   },
-   {
-    "station": "Palo",
-    "elev": "9,330 ft",
-    "depth": "0 in",
-    "swe": "0.4 in"
-   },
-   {
-    "station": "Tolby",
-    "elev": "10,210 ft",
-    "depth": "2 in",
-    "swe": "0.9 in"
-   }
-  ],
-  "snow_note": "Start-of-day readings for Friday. Snow water is 93 percent of median at Taos Powderhorn and 88 percent at Gallegos Peak, but only 33 to 50 percent at Palo and Tolby on the east side of the range.",
-  "ski_title": "Ski areas",
-  "ski_col": "Status",
-  "ski": [
-   {
-    "name": "Sipapu",
-    "status": "Open · 3 of 6 lifts · 14 in base · 2–4 in forecast Sat",
-    "key": true
-   },
-   {
-    "name": "Taos Ski Valley",
-    "status": "Open · 6 of 13 lifts · 20 in base"
-   },
-   {
-    "name": "Ski Santa Fe",
-    "status": "Open · 3 of 7 lifts · 20 in base"
-   },
-   {
-    "name": "Pajarito",
-    "status": "Open · 1 of 6 lifts · 12 in base"
-   },
-   {
-    "name": "Red River",
-    "status": "Temporarily closed · 10–16 in base"
-   },
-   {
-    "name": "Ski Apache",
-    "status": "Listed temporarily closed"
-   },
-   {
-    "name": "Angel Fire",
-    "status": "~Dec 11"
-   }
-  ],
-  "ski_note": "Statuses from this morning's OnTheSnow and Sipapu reports. Resort base depths include man-made snow. Dates with ~ are projected and may change.",
-  "panels": [
-   {
-    "kicker": "Today",
-    "title": "Quiet and chilly",
-    "paras": [
-     "Partly sunny with highs in the upper 30s and 40s in the mountain towns. Winds stay light.",
-     "Showers reach northwest New Mexico late, and snow showers begin in the northern mountains before dawn Saturday."
-    ]
-   },
-   {
-    "kicker": "Saturday",
-    "title": "Snow with a cold front",
-    "paras": [
-     "A band of rain and snow crosses from west to east, reaching the Rio Grande Valley by mid-afternoon. Snow levels fall to 6,000 to 6,500 feet.",
-     "Most areas above 7,000 feet see 1 to 3 inches. Gusty west winds follow Saturday night east of the central mountains."
-    ]
-   },
-   {
-    "kicker": "Looking ahead",
-    "title": "Wind in the northeast, then deep cold",
-    "paras": [
-     "A backdoor front Sunday morning brings gusts over 50 mph to the northeast, with snow and poor visibility possible from Raton Pass to Capulin.",
-     "Sunday night looks like the coldest of the season so far. High valleys like Angel Fire and Red River could drop into the single digits or colder on clear, calm nights."
-    ]
-   }
-  ],
-  "sources": "NWS Albuquerque forecast and discussion, NRCS SNOTEL, NMRoads, Angel Fire airport observations, Sipapu snow report, OnTheSnow, NOAA Climate Prediction Center, Open-Meteo model data (HRRR, RRFS, NBM, ECMWF, GFS).",
-  "town_title": "Mountain towns",
-  "tables": [
-   {
-    "kicker": "Travel",
-    "title": "Travel routes",
-    "cols": [
-     "Route",
-     "Conditions"
-    ],
-    "rows": [
-     [
-      {
-       "name": "I-25 north",
-       "sub": "Raton Pass – Las Vegas"
-      },
-      "No reports now · wind and snow near Raton Pass Sun"
-     ],
-     [
-      {
-       "name": "I-25 central",
-       "sub": "Las Vegas – Santa Fe – Albuquerque"
-      },
-      "No reported issues"
-     ],
-     [
-      {
-       "name": "I-25 south",
-       "sub": "Albuquerque – Las Cruces"
-      },
-      "No reported issues"
-     ],
-     [
-      {
-       "name": "I-40 east",
-       "sub": "Texas line – Clines Corners – Albuquerque"
-      },
-      "No reported issues"
-     ],
-     [
-      {
-       "name": "I-40 west",
-       "sub": "Albuquerque – Gallup – Arizona line"
-      },
-      "No reported issues · rain and snow Sat"
-     ],
-     [
-      {
-       "name": "Mountain highways",
-       "sub": "NM-518, US-64, NM-434, NM-38, NM-75, NM-150, NM-68"
-      },
-      "Wet with icy spots around Taos and Peñasco · US-64 difficult near Canjilon"
-     ]
-    ],
-    "key_rows": [
-     0,
-     5
-    ],
-    "note": "NMRoads this morning lists fair conditions, wet with icy spots, around Taos and Peñasco, and difficult driving on US-64 near Canjilon. No closures on I-25, I-40 or the mountain highways. Expect slick roads Saturday as snow levels fall, and dangerous wind and snow near Raton Pass Sunday morning. Check nmroads.com before leaving."
-   }
-  ]
- }
+  }
 }
