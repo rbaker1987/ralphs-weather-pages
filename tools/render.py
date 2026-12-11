@@ -6,6 +6,7 @@ Writes east-texas/index.html and nm-mountains/index.html.
 Page text comes only from the JSON; layout and styling live here and in assets/style.css.
 """
 import json, sys, os
+from datetime import datetime
 from html import escape as e
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,6 +76,7 @@ def head(title, desc, body, cls):
 {body}
 </main>
 </div>
+<script src="../assets/live.js" defer></script>
 </body>
 </html>
 '''
@@ -165,6 +167,36 @@ def footer(links, sources):
   </footer>'''
 
 
+# Live notices (assets/live.js): active NWS alerts fetched when the page opens, and a note
+# shown when the page is out of date. Both stay hidden unless there's something to say.
+LIVE = {
+    "et": {"tz": "America/Chicago", "office": "NWS Shreveport", "office_url": "https://www.weather.gov/shv/",
+           "alerts": "https://api.weather.gov/alerts/active?area=TX&status=actual", "sender": "NWS Shreveport",
+           "title": "NWS alerts for East Texas"},
+    "nm": {"tz": "America/Denver", "office": "NWS Albuquerque", "office_url": "https://www.weather.gov/abq/",
+           # Tusas, Jemez, Northern/Southern/East Slopes Sangre de Cristo, Upper Rio Grande Valley
+           "alerts": "https://api.weather.gov/alerts/active?zone=NMZ210,NMZ211,NMZ213,NMZ214,NMZ215,NMZ216&status=actual",
+           "sender": "", "title": "NWS alerts for the northern mountains"},
+}
+
+
+def live(page, date_label):
+    c = LIVE[page]
+    try:
+        when = datetime.strptime(date_label, "%A, %b %d, %Y")
+        short, iso = f"{when:%A}, {when:%b} {when.day}", f"{when:%Y-%m-%d}"
+    except ValueError:  # an odd date label skips the out-of-date note rather than breaking the daily build
+        short, iso = date_label, ""
+    return f'''  <div id="live" class="live" hidden data-tz="{c["tz"]}" data-date="{iso}" data-alerts="{e(c["alerts"])}" data-sender="{e(c["sender"])}">
+    <p class="stale" hidden>This forecast is from {e(short)}. Today's update hasn't posted yet, so check <a href="{c["office_url"]}">{c["office"]}</a> for the latest.</p>
+    <div class="alerts" hidden aria-live="polite">
+      <h2>{e(c["title"])}</h2>
+      <ul></ul>
+      <a href="{c["office_url"]}">Details at {c["office"]}</a>
+    </div>
+  </div>'''
+
+
 def table(cols, rows):
     """cols: [(header, cls)], rows: list of (row_cls, [cell_html])"""
     th = "".join(f'<th class="{c}">{e(h)}</th>' if c else f"<th>{e(h)}</th>" for h, c in cols)
@@ -205,6 +237,7 @@ def table_panels(tables):
 
 def east_texas(d):
     b = [mast("Ralph's Weather", "East Texas Weather", "Tyler · Smith County area", d["date_label"], d["issued"]),
+         live("et", d["date_label"]),
          chips(d["chips"]),
          hero([{"style": "hi", "value": f'{d["hi"]}°', "label": d.get("hi_label", "High today")},
                {"style": "lo", "value": f'{d["lo"]}°', "label": d.get("lo_label", "Low tonight")}],
@@ -248,6 +281,7 @@ def nm_hero(d):
 
 def nm(d):
     b = [mast("New Mexico Mountains Weather & Info", "Northern Mountains Report", "Sangre de Cristo & Tusas Mountains", d["date_label"], d["issued"]),
+         live("nm", d["date_label"]),
          chips(d["chips"]),
          hero(nm_hero(d), d["headline"], d["summary"])]
     c = d["town_cols"]  # labels for the four day columns, e.g. Today high / Tonight low / Wed high / Wed night

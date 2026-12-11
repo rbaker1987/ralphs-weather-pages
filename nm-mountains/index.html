@@ -41,6 +41,15 @@
     <div class="when"><b>Forecast for Friday, Dec 11, 2026</b><span>Issued 5:45 AM MST · Updated each morning</span></div>
   </header>
 
+  <div id="live" class="live" hidden data-tz="America/Denver" data-date="2026-12-11" data-alerts="https://api.weather.gov/alerts/active?zone=NMZ210,NMZ211,NMZ213,NMZ214,NMZ215,NMZ216&amp;status=actual" data-sender="">
+    <p class="stale" hidden>This forecast is from Friday, Dec 11. Today's update hasn't posted yet, so check <a href="https://www.weather.gov/abq/">NWS Albuquerque</a> for the latest.</p>
+    <div class="alerts" hidden aria-live="polite">
+      <h2>NWS alerts for the northern mountains</h2>
+      <ul></ul>
+      <a href="https://www.weather.gov/abq/">Details at NWS Albuquerque</a>
+    </div>
+  </div>
+
   <div class="status">
     <span class="chip "><i></i>Windy tonight</span>
     <span class="chip watch"><i></i>Snow Saturday night into Sunday</span>
@@ -179,5 +188,6 @@
   </footer>
 </main>
 </div>
+<script src="../assets/live.js" defer></script>
 </body>
 </html>
