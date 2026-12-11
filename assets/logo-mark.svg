@@ -1,20 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" role="img" aria-label="Ralph's Weather">
+  <!-- The words are drawn as shapes (Anton font, SIL Open Font License), so the
+       logo looks the same on every device and needs no installed font. -->
   <defs>
     <style>
-      /* Impact isn't installed on Android or Linux, so each word has a fixed
-         textLength: whatever bold font the device has is fitted to the same
-         width, and the words never clip or run into the bolt. */
-      .logo-text {
-        font-family: 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', 'Arial Black', 'Roboto Condensed', 'Helvetica Neue', Arial, sans-serif;
-        fill: #ffffff;
-        font-weight: 900;
-      }
+      .logo-text { fill: #ffffff; }
       .lightning { fill: #FFD700; stroke: #FFA500; stroke-width: 1.5; stroke-linejoin: miter; }
     </style>
   </defs>
 
-  <!-- First word, kept left of the bolts (x 5 to 82) -->
-  <text class="logo-text" font-size="20" x="5" y="28" textLength="77" lengthAdjust="spacingAndGlyphs">RALPH'S</text>
+  <!-- RALPH'S, left of the bolts -->
+  <path class="logo-text" d="M5.3 28V10H10.82Q12.2 10 12.91 10.63Q13.61 11.26 13.85 12.39Q14.09 13.52 14.09 15.04Q14.09 16.51 13.72 17.39Q13.35 18.27 12.31 18.61Q13.16 18.79 13.51 19.46Q13.85 20.12 13.85 21.19V28H10.3V20.95Q10.3 20.17 9.98 19.98Q9.65 19.79 8.94 19.79V28ZM8.96 16.67H9.83Q10.57 16.67 10.57 15.04Q10.57 13.99 10.41 13.66Q10.25 13.33 9.8 13.33H8.96ZM17.29 28 19.03 10H25.13L26.84 28H23.44L23.18 25.1H21.01L20.79 28ZM21.27 22.22H22.9L22.12 13.07H21.95ZM30.45 28V10H34.05V24.93H37.75V28ZM41.27 28V10H46.03Q47.52 10 48.39 10.66Q49.27 11.33 49.65 12.56Q50.02 13.78 50.02 15.48Q50.02 17.12 49.71 18.33Q49.39 19.54 48.58 20.21Q47.76 20.87 46.27 20.87H44.81V28ZM44.81 17.64H45.01Q46.02 17.64 46.24 17.08Q46.47 16.51 46.47 15.42Q46.47 14.4 46.25 13.84Q46.03 13.28 45.21 13.28H44.81ZM53.66 28V10H57.24V16.43H58.94V10H62.52V28H58.94V19.84H57.24V28ZM67.26 16.5 66.23 10H69.83L69.06 16.5ZM77.87 28.16Q75.4 28.16 74.31 26.94Q73.22 25.71 73.22 23.03V21.27H76.78V23.52Q76.78 24.14 76.97 24.5Q77.16 24.85 77.63 24.85Q78.12 24.85 78.31 24.56Q78.5 24.28 78.5 23.62Q78.5 22.79 78.34 22.24Q78.17 21.68 77.77 21.17Q77.37 20.67 76.65 19.99L75.03 18.46Q73.22 16.75 73.22 14.55Q73.22 12.25 74.29 11.04Q75.36 9.84 77.39 9.84Q79.86 9.84 80.9 11.16Q81.94 12.47 81.94 15.16H78.28V13.93Q78.28 13.56 78.07 13.35Q77.86 13.15 77.5 13.15Q77.07 13.15 76.87 13.39Q76.67 13.63 76.67 14.01Q76.67 14.39 76.88 14.83Q77.08 15.27 77.68 15.84L79.76 17.83Q80.38 18.43 80.9 19.09Q81.43 19.75 81.74 20.62Q82.06 21.5 82.06 22.75Q82.06 25.29 81.12 26.73Q80.19 28.16 77.87 28.16Z"/>
 
   <!-- Second lightning bolt as shadow accent (on the right) -->
   <path d="M 102,10 L 92,22 L 102,22 L 92,34 Z" fill="#FFD700" opacity="0.4" stroke="#FFA500" stroke-width="1"/>
@@ -22,6 +17,6 @@
   <!-- Main lightning bolt between the words (on the left) -->
   <path class="lightning" d="M 97,8 L 87,20 L 97,20 L 87,32 Z"/>
 
-  <!-- Second word, right of the bolts (x 106 to 195) -->
-  <text class="logo-text" font-size="20" x="106" y="28" textLength="89" lengthAdjust="spacingAndGlyphs">WEATHER</text>
+  <!-- WEATHER, right of the bolts -->
+  <path class="logo-text" d="M108.21 28 106.28 10H109.79L110.79 21.36L111.8 10H115.15L116.11 21.36L117.08 10H120.64L118.67 28H114.36L113.46 19.34L112.6 28ZM124.21 28V10H131.41V13.48H127.87V16.99H131.27V20.37H127.87V24.49H131.64V28ZM134.84 28 136.58 10H142.68L144.39 28H140.99L140.73 25.1H138.56L138.34 28ZM138.82 22.22H140.45L139.67 13.07H139.5ZM149.54 28V13.46H147.4V10H155.28V13.46H153.14V28ZM158.78 28V10H162.36V16.43H164.06V10H167.64V28H164.06V19.84H162.36V28ZM171.73 28V10H178.93V13.48H175.39V16.99H178.79V20.37H175.39V24.49H179.17V28ZM182.85 28V10H188.38Q189.76 10 190.46 10.63Q191.17 11.26 191.41 12.39Q191.65 13.52 191.65 15.04Q191.65 16.51 191.28 17.39Q190.9 18.27 189.87 18.61Q190.72 18.79 191.06 19.46Q191.4 20.12 191.4 21.19V28H187.86V20.95Q187.86 20.17 187.53 19.98Q187.21 19.79 186.5 19.79V28ZM186.52 16.67H187.39Q188.13 16.67 188.13 15.04Q188.13 13.99 187.97 13.66Q187.8 13.33 187.35 13.33H186.52Z"/>
 </svg>
