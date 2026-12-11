@@ -228,24 +228,42 @@ def east_texas(d):
                 "\n\n".join(b), "et")
 
 
+def nm_hero(d):
+    """Hero readings for the NM page, led by the first day's highs across the mountain towns.
+
+    The day's highs are worked out from the town table, so the hero always opens with
+    "what's it like today". Readings from today.json follow; a big low is shown at the
+    medium size so it doesn't read as today's temperature.
+    """
+    highs = [int(t["d1_hi"]) for t in d["towns"]]
+    rs = []
+    if highs:
+        lo, hi = min(highs), max(highs)
+        rs.append({"style": "hi", "value": f"{lo}–{hi}°" if lo != hi else f"{hi}°",
+                   "label": f'{d["town_cols"][0]}s|Mountain towns'})
+    for r in d["hero"]:
+        rs.append(dict(r, style="lo") if r.get("style") in ("big-cold", "hi") else r)
+    return rs
+
+
 def nm(d):
     b = [mast("New Mexico Mountains Weather & Info", "Northern Mountains Report", "Sangre de Cristo & Tusas Mountains", d["date_label"], d["issued"]),
          chips(d["chips"]),
-         hero(d["hero"], d["headline"], d["summary"])]
+         hero(nm_hero(d), d["headline"], d["summary"])]
     c = d["town_cols"]  # labels for the four day columns, e.g. Today high / Tonight low / Wed high / Wed night
     rows = []
     for t in d["towns"]:
         pop = int(t["pop"])
         cells = [f'<td>{e(t["name"])}<span class="el">{e(t["elev"])}</span></td>',
-                 f'<td class="num hide-sm"><span class="h">{e(str(t["d1_hi"]))}°</span></td>',
-                 f'<td class="num"><span class="l">{e(str(t["n1_lo"]))}°</span></td>',
+                 f'<td class="num"><span class="h">{e(str(t["d1_hi"]))}°</span></td>',
+                 f'<td class="num hide-sm"><span class="l">{e(str(t["n1_lo"]))}°</span></td>',
                  f'<td class="num"><span class="meter"><i style="width:{pop}%"></i></span>{pop}%</td>',
                  f'<td class="num hide-sm"><span class="h">{e(str(t["d2_hi"]))}°</span></td>',
                  f'<td class="num"><span class="l">{e(str(t["n2_lo"]))}°</span></td>']
         rows.append(("key" if t.get("key") else "", cells))
     b.append(f'''  <section aria-label="Town forecasts">
     <div class="sec-h"><h3>{e(d.get("town_title", "Mountain towns"))}</h3><span>NWS Albuquerque</span></div>
-{table([("Town", ""), (c[0], "hide-sm"), (c[1], ""), ("Precip", ""), (c[2], "hide-sm"), (c[3], "")], rows).replace(chr(10) + "    ", chr(10) + "    ")}
+{table([("Town", ""), (c[0], ""), (c[1], "hide-sm"), ("Precip", ""), (c[2], "hide-sm"), (c[3], "")], rows).replace(chr(10) + "    ", chr(10) + "    ")}
   </section>''')
     b.append(days(d["days"], "The week ahead", "Northern mountains"))
     extra = []
