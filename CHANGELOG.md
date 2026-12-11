@@ -4,8 +4,12 @@
 
 ### Fixed
 
+- NM page: the top of the page now opens with the day's highs across the mountain towns, worked out from the town table, so a visitor sees today's temperatures first. A big low from the forecast (like Saturday night's) now shows at the medium size so it isn't read as today's temperature. On phones the town table now keeps today's high and hides tonight's low instead (#7).
+- Logo: the words are now drawn as shapes in the Anton font (SIL Open Font License), so the logo looks the same on every device and no longer depends on Impact being installed. Phones without Impact (Android, Linux) used to show "RALPH'S WEATHE", with the first word running into the lightning bolt.
+- Contrast: menu links, the orange page label, panel headers, footer buttons, fact cards and the red high temperatures now meet the WCAG AA contrast level for small text. The current page in the menu is bold with a yellow underline.
 - Long chips and hourly cards stay inside narrow phone screens, and hover lifts respect reduced motion (#3).
 
 ### Added
 
 - CLAUDE.md with the agent map: which shared agent handles each kind of work, and a changelog entry inside every PR (#1).
+- tools/validate.py, a standard-library check of today.json and the built pages (fields, icons, private words, page drift, broken local links), plus a .gitignore that keeps Python cache files out; a stray render.py cache file from #7 is removed (#2).
