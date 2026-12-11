@@ -110,9 +110,12 @@ def test_table_rows_and_key_rows(tmp_path):
 
 def test_weekday_must_match_date(tmp_path):
     data = copy.deepcopy(TODAY)
-    data["east_texas"]["date_label"] = "Thursday, Dec 2, 2026"
+    # same date as the NM page, wrong weekday (built from today's data so the test doesn't age)
+    weekday, rest = data["nm"]["date_label"].split(", ", 1)
+    wrong = "Monday" if weekday != "Monday" else "Tuesday"
+    data["east_texas"]["date_label"] = f"{wrong}, {rest}"
     r = run(tmp_path, data)
-    assert errors_about(r, "Dec 2, 2026 is a Wednesday")
+    assert errors_about(r, f"{rest} is a {weekday}")
     assert warnings_about(r, "East Texas is dated") == []  # same date, wrong weekday
 
 
