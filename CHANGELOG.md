@@ -11,6 +11,7 @@
 
 ### Added
 
+- East Texas page: a snow chances card for early Monday, Dec 14, covering rain mixing with or briefly changing to light snow north of I-30 (Red River counties, southeast Oklahoma, southwest Arkansas), with little or no accumulation expected and NWS Fort Worth and Shreveport as the main sources. It lives in `data/today.json`, so the next daily rebuild replaces it.
 - CLAUDE.md with the agent map: which shared agent handles each kind of work, and a changelog entry inside every PR (#1).
 - tools/validate.py, a standard-library check of today.json and the built pages (fields, icons, private words, page drift, broken local links), plus a .gitignore that keeps Python cache files out; a stray render.py cache file from #7 is removed (#2).
 - Rule in `CLAUDE.md` to resolve review comments before a PR is merged or handed back: address each comment, mark each addressed review conversation resolved, and reply under comments in the PR's main conversation (#6).
