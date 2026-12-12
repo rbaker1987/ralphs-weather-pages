@@ -127,6 +127,15 @@
     ],
     "panels": [
       {
+        "kicker": "Snow chances",
+        "title": "A few flakes possible north of I-30 early Monday",
+        "paras": [
+          "As Sunday night's rain winds down, colder air wraps in behind the storm. Rain may mix with or briefly change to light snow before it ends, mainly between about 3 AM and 9 AM Monday. The best chance is north of I-30: the Red River counties from Paris and Clarksville over to Texarkana, plus southeast Oklahoma and southwest Arkansas.",
+          "Most places that see flakes get no accumulation. Air temps sit in the mid 30s and the ground is still warm, so a dusting on grass, decks or car tops is the most you'd see where snow falls hardest. Roads should stay wet. South of I-30, including Tyler, Longview and Lufkin, expect plain rain that ends Monday morning.",
+          "NWS Fort Worth calls for little or no accumulation and says to consider yourself lucky if you see a few flakes. NWS Shreveport keeps any wintry mix to trace amounts, mainly in the Ouachita Mountains. The European ensemble is the most bullish, with a little over half its runs giving the Paris area a tenth of an inch or more; the American and Canadian models are lower. Confidence is low."
+        ]
+      },
+      {
         "kicker": "Today",
         "title": "Warm and windy",
         "paras": [
