@@ -1,149 +1,149 @@
 {
   "east_texas": {
-    "date_label": "Saturday, Dec 12, 2026",
-    "issued": "6:45 AM CST",
+    "date_label": "Sunday, Dec 13, 2026",
+    "issued": "6:35 AM CST",
     "chips": [
       {
-        "text": "Warm and windy today",
-        "kind": ""
-      },
-      {
-        "text": "Rain and a few storms Sunday",
+        "text": "Rain and storms this afternoon",
         "kind": "watch"
       },
       {
-        "text": "Freezing temps Tuesday morning",
+        "text": "Colder and windy Monday",
         "kind": ""
+      },
+      {
+        "text": "Freeze Tuesday morning",
+        "kind": "watch"
       }
     ],
-    "hi": 74,
-    "lo": 49,
-    "headline": "A warm, windy Saturday, then rain and a few storms Sunday afternoon and night, followed by the coldest mornings so far",
-    "summary": "Highs reach the low to mid 70s today under mostly sunny skies, with south winds gusting near 30 mph. A few light showers are possible late tonight. A cold front brings rain and a few thunderstorms Sunday, mainly from mid afternoon into Sunday night. Monday stays in the upper 40s, and lows fall into the upper 20s by Tuesday morning.",
-    "rain_note": "Mostly dry today. A few light showers moved through early this morning. Sunday's rain should total about half an inch to three quarters of an inch, heaviest Sunday evening.",
+    "hi": 61,
+    "lo": 38,
+    "headline": "Rain and a few storms this afternoon and evening, then the coldest air so far this season",
+    "summary": "A stalled front brings rain and a few thunderstorms this afternoon and evening. Most spots get half an inch to an inch. A stronger storm could drop hail, mainly south of I-20. Monday turns much colder with gusty northwest winds, and Tuesday morning brings a widespread freeze.",
+    "rain_note": "A few light showers this morning. The heaviest rain falls from about 3 PM to 9 PM. Totals of half an inch to an inch are most likely.",
     "hourly": [
       {
         "time": "8 AM",
-        "icon": "pcloud",
-        "temp": 55,
-        "sky": "Mostly sunny, 6%",
-        "wind": "S 10 mph"
+        "icon": "rain",
+        "temp": 49,
+        "sky": "Chance of light rain, 25%",
+        "wind": "NE 5 mph"
       },
       {
         "time": "Noon",
-        "icon": "sun",
-        "temp": 69,
-        "sky": "Mostly sunny, 2%",
-        "wind": "S 20 mph, gusts near 30"
+        "icon": "rain",
+        "temp": 58,
+        "sky": "Chance of light rain, 43%",
+        "wind": "N 5 mph"
       },
       {
         "time": "3 PM",
-        "icon": "sun",
-        "temp": 74,
-        "sky": "Sunny, 1%",
-        "wind": "S 15 mph, gusts 25"
+        "icon": "storm",
+        "temp": 60,
+        "sky": "Rain and storms, 87%",
+        "wind": "N 5 mph"
       },
       {
         "time": "6 PM",
-        "icon": "moon",
-        "temp": 67,
-        "sky": "Mostly clear, 5%",
-        "wind": "S 5 mph"
+        "icon": "storm",
+        "temp": 56,
+        "sky": "Rain and storms, 94%",
+        "wind": "NW 5 mph"
       },
       {
         "time": "9 PM",
         "icon": "rain",
-        "temp": 59,
-        "sky": "Slight chance of light rain, 16%",
-        "wind": "SW 5 mph"
+        "temp": 51,
+        "sky": "Rain tapering, 54%",
+        "wind": "N 10 mph"
       },
       {
-        "time": "6 AM Sun",
-        "icon": "rain",
-        "temp": 50,
-        "sky": "Slight chance of light rain, 18%",
-        "wind": "N 5 mph"
+        "time": "6 AM Mon",
+        "icon": "cloud",
+        "temp": 41,
+        "sky": "Cloudy, 8%",
+        "wind": "NW 15 mph, gusts 25"
       }
     ],
     "days": [
       {
-        "day": "Sat",
-        "icon": "sun",
-        "hi": 74,
-        "lo": 49,
-        "flag": true,
-        "text": "Mostly sunny, warm and windy. Gusts near 30 mph. A slight chance of light rain late tonight."
-      },
-      {
         "day": "Sun",
         "icon": "storm",
-        "hi": 62,
-        "lo": 37,
-        "text": "Rain likely, mainly afternoon and night, with a few storms. Small hail possible in a stronger storm."
+        "hi": 61,
+        "lo": 38,
+        "flag": true,
+        "text": "Rain and a few storms this afternoon and evening. Hail possible in a stronger storm."
       },
       {
         "day": "Mon",
         "icon": "pcloud",
-        "hi": 49,
-        "lo": 28,
-        "text": "Partly sunny, breezy and much colder. Northwest gusts near 30 mph."
+        "hi": 48,
+        "lo": 30,
+        "text": "Mostly cloudy, breezy and much colder. Northwest gusts near 30 mph."
       },
       {
         "day": "Tue",
         "icon": "sun",
-        "hi": 53,
-        "lo": 36,
+        "hi": 52,
+        "lo": 33,
         "text": "Sunny and cool after a freezing start."
       },
       {
         "day": "Wed",
         "icon": "sun",
-        "hi": 60,
-        "lo": 39,
+        "hi": 58,
+        "lo": 37,
         "text": "Sunny and milder."
+      },
+      {
+        "day": "Thu",
+        "icon": "sun",
+        "hi": 57,
+        "lo": 34,
+        "text": "Mostly sunny and cool."
       }
     ],
     "facts": [
       {
         "k": "Severe storms",
-        "v": "Low risk Sunday",
-        "p": "A few storms Sunday afternoon and evening could produce small hail. The main severe risk stays near the coast."
+        "v": "Marginal risk today",
+        "p": "A few storms this afternoon and evening could produce hail. The greater risk is in Deep East Texas and Louisiana."
       },
       {
         "k": "Power",
-        "v": "Little risk today",
-        "p": "Calm, dry weather today. Gusty storms Sunday evening could cause isolated outages."
+        "v": "Low risk",
+        "p": "Statewide outages are very low this morning. Gusty storms this evening could cause isolated outages."
       },
       {
-        "k": "School closings",
-        "v": "Weekend",
-        "p": "No school today or Sunday. Monday looks dry and cold."
+        "k": "Monday",
+        "v": "Cold and windy",
+        "p": "Morning wind chills in the 20s and 30s. Northwest gusts near 30 mph. Dress warmly for anything outdoors Monday evening."
       },
       {
         "k": "Freeze",
-        "v": "Upper 20s Tuesday morning",
-        "p": "NWS lows near 28 Monday night. Rural low spots may run a few degrees colder. Protect pets, plants and outdoor pipes."
+        "v": "Near 30 Tuesday morning",
+        "p": "NWS lows near 30 Monday night. Rural low spots may reach the upper 20s. Protect pets, plants and outdoor pipes."
       }
     ],
     "panels": [
       {
         "kicker": "Today",
-        "title": "Warm and windy",
+        "title": "Rain and a few storms",
         "paras": [
-          "Mostly sunny with highs in the low to mid 70s, well above normal for mid December. South winds of 15 to 20 mph gust near 30 mph this afternoon.",
-          "A few light showers are possible after 9 PM, but most of the night stays dry. Lows near 50."
+          "Light showers this morning, then rain and thunderstorms from mid afternoon into the evening. Highs near 60.",
+          "Most of the area is in a marginal risk for severe storms, mainly for hail. Rain tapers late tonight as north winds pick up. Lows in the upper 30s."
         ]
       },
       {
-        "kicker": "Sunday into next week",
-        "title": "Rain, then the coldest air so far",
+        "kicker": "This week",
+        "title": "Colder, then a slow warm up",
         "paras": [
-          "A cold front stalls over the area Sunday. Rain chances climb through the afternoon and peak Sunday evening, with a few thunderstorms. Most spots get half an inch to three quarters of an inch.",
-          "Rain ends early Monday. Highs Monday stay in the upper 40s with a gusty northwest wind, and Tuesday morning lows fall into the upper 20s. A warming trend follows midweek."
+          "Monday stays in the upper 40s under clouds with northwest gusts near 30 mph. Tuesday morning brings the first widespread freeze for many spots.",
+          "Sunny and milder Wednesday and Thursday. Small rain chances return Friday and Saturday."
         ]
       }
     ],
-    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, NOAA Storm Prediction Center, NOAA Climate Prediction Center, Texas A&M Forest Service, DriveTexas.",
+    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, NOAA Storm Prediction Center, NOAA Climate Prediction Center, Texas A&M Forest Service, PowerOutage.us.",
     "days_note": "High / low the next morning",
     "tables": [
       {
@@ -157,49 +157,49 @@
         "rows": [
           [
             {
-              "name": "Sunday",
-              "sub": "clouds, light showers"
-            },
-            "49–52°",
-            "47–50°"
-          ],
-          [
-            {
               "name": "Monday",
-              "sub": "rain ending, north winds"
+              "sub": "clouds, north winds"
             },
-            "36–39°",
-            "33–36°"
+            "37–40°",
+            "34–37°"
           ],
           [
             {
               "name": "Tuesday",
               "sub": "clear and calm"
             },
-            "27–30°",
-            "24–27°"
+            "29–32°",
+            "26–29°"
           ],
           [
             {
               "name": "Wednesday",
               "sub": "clear"
             },
-            "35–38°",
-            "32–35°"
+            "32–35°",
+            "29–32°"
           ],
           [
             {
               "name": "Thursday",
               "sub": "mostly clear"
             },
-            "38–41°",
-            "35–38°"
+            "36–39°",
+            "33–36°"
+          ],
+          [
+            {
+              "name": "Friday",
+              "sub": "partly cloudy"
+            },
+            "33–36°",
+            "30–33°"
           ]
         ],
         "key_rows": [
-          2
+          1
         ],
-        "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek bottoms and open fields, which can run several degrees colder on calm, clear nights. Tuesday morning is the coldest of the week and the first widespread freeze for many spots. Protect outdoor pipes and pets."
+        "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek bottoms and open fields, which can run several degrees colder on calm, clear nights. Tuesday morning is the coldest of the week and the first widespread freeze for many spots."
       }
     ],
     "hi_label": "High today",
@@ -207,162 +207,162 @@
     "hourly_title": "Today and tonight"
   },
   "nm": {
-    "date_label": "Saturday, Dec 12, 2026",
-    "issued": "5:45 AM MST",
+    "date_label": "Sunday, Dec 13, 2026",
+    "issued": "5:35 AM MST",
     "chips": [
       {
-        "text": "Windy this morning",
-        "kind": ""
-      },
-      {
-        "text": "Snow tonight into Sunday",
+        "text": "Winter Storm Warning on I-25",
         "kind": "watch"
       },
       {
-        "text": "Coldest nights of the season",
+        "text": "Snow ending this afternoon",
         "kind": ""
+      },
+      {
+        "text": "Coldest nights of the season",
+        "kind": "watch"
       }
     ],
     "hero": [
       {
         "style": "big-cold",
-        "value": "-14°",
-        "label": "Angel Fire|NWS low Sunday night"
+        "value": "-11°",
+        "label": "Angel Fire|NWS low tonight"
       },
       {
         "style": "side",
-        "value": "Up to 6 in",
-        "label": "Snow|East slopes of the Sangres, tonight–Sun"
+        "value": "Warning",
+        "label": "Winter storm|I-25 Raton to Las Vegas and Glorieta, until 5 PM"
       }
     ],
-    "headline": "Windy and turning colder today. Snow tonight and Sunday along the east side of the Sangre de Cristos and the northeast plains, then the coldest nights of the season.",
-    "summary": "West winds gust 40 to 50 mph along the east slopes this morning, then a strong cold front moves in this afternoon. Snow develops near the Sangre de Cristos around midnight and spreads toward I-40 by Sunday morning. A Winter Weather Advisory runs from 11 PM tonight to 5 PM Sunday, with 2 to 4 inches and up to 6 inches on the east slopes. Sunday night is the coldest of the season, with wind chills below zero.",
+    "headline": "Snow is running heavier than expected on the east side of the Sangre de Cristos. It ends this afternoon, then the coldest nights of the season arrive.",
+    "summary": "A Winter Storm Warning covers I-25 from Las Vegas to Raton and through Glorieta Pass until 5 PM. Advisories now include the Sandias, Manzanos, Estancia Basin and Santa Fe. Snow tapers this afternoon. Tonight and Monday night bring the coldest temperatures of the season, with wind chills below zero across the north.",
     "town_cols": [
-      "Sat high",
-      "Sat night",
       "Sun high",
-      "Sun night"
+      "Sun night",
+      "Mon high",
+      "Mon night"
     ],
     "towns": [
       {
         "name": "Red River",
         "elev": "8,650 ft",
-        "d1_hi": 28,
-        "n1_lo": 6,
-        "pop": 20,
-        "d2_hi": 18,
-        "n2_lo": 5
+        "d1_hi": 18,
+        "n1_lo": 2,
+        "pop": 60,
+        "d2_hi": 20,
+        "n2_lo": 0
       },
       {
         "name": "Angel Fire",
         "elev": "8,400 ft",
-        "d1_hi": 33,
-        "n1_lo": 4,
-        "pop": 50,
-        "d2_hi": 23,
-        "n2_lo": -14,
+        "d1_hi": 23,
+        "n1_lo": -11,
+        "pop": 80,
+        "d2_hi": 25,
+        "n2_lo": -12,
         "key": true
       },
       {
         "name": "Questa",
         "elev": "7,500 ft",
-        "d1_hi": 35,
-        "n1_lo": 10,
-        "pop": 10,
-        "d2_hi": 26,
+        "d1_hi": 25,
+        "n1_lo": 8,
+        "pop": 30,
+        "d2_hi": 27,
         "n2_lo": 8
       },
       {
         "name": "Chama",
         "elev": "7,900 ft",
-        "d1_hi": 30,
-        "n1_lo": 3,
-        "pop": 5,
-        "d2_hi": 25,
-        "n2_lo": 6
+        "d1_hi": 24,
+        "n1_lo": 4,
+        "pop": 0,
+        "d2_hi": 28,
+        "n2_lo": 5
       },
       {
         "name": "Taos",
         "elev": "6,970 ft",
-        "d1_hi": 38,
-        "n1_lo": 13,
-        "pop": 10,
-        "d2_hi": 30,
-        "n2_lo": 6
+        "d1_hi": 30,
+        "n1_lo": 3,
+        "pop": 30,
+        "d2_hi": 31,
+        "n2_lo": 5
       },
       {
         "name": "Mora",
         "elev": "7,200 ft",
-        "d1_hi": 41,
-        "n1_lo": 16,
-        "pop": 80,
-        "d2_hi": 27,
-        "n2_lo": 9
+        "d1_hi": 26,
+        "n1_lo": 7,
+        "pop": 100,
+        "d2_hi": 30,
+        "n2_lo": 7
       },
       {
         "name": "Pecos",
         "elev": "6,900 ft",
-        "d1_hi": 41,
-        "n1_lo": 18,
-        "pop": 60,
-        "d2_hi": 30,
-        "n2_lo": 11
+        "d1_hi": 30,
+        "n1_lo": 10,
+        "pop": 80,
+        "d2_hi": 33,
+        "n2_lo": 10
       },
       {
         "name": "Los Alamos",
         "elev": "7,300 ft",
-        "d1_hi": 39,
-        "n1_lo": 18,
-        "pop": 10,
-        "d2_hi": 29,
+        "d1_hi": 29,
+        "n1_lo": 15,
+        "pop": 5,
+        "d2_hi": 32,
         "n2_lo": 15
       }
     ],
     "days": [
       {
-        "day": "Sat",
-        "icon": "wind",
-        "temp_text": "Turning colder",
-        "flag": true,
-        "text": "Windy this morning, then a strong cold front. Snow develops near the Sangres around midnight."
-      },
-      {
         "day": "Sun",
         "icon": "snow",
         "temp_text": "Well below normal",
-        "text": "Snow in the morning, tapering in the afternoon. Slick roads on I-25 and I-40 in the northeast."
+        "flag": true,
+        "text": "Snow ending this afternoon. Hazardous travel on I-25 and possibly I-40 in the east."
       },
       {
         "day": "Mon",
         "icon": "sun",
         "temp_text": "Well below normal",
-        "text": "Sunny and very cold after the coldest night of the season. Wind chills below zero early."
+        "text": "Sunny and very cold. Wind chills below zero early. Light snow possible near Raton Pass."
       },
       {
         "day": "Tue",
         "icon": "sun",
         "temp_text": "Below normal",
-        "text": "Sunny and slowly warming."
+        "text": "Sunny and 5 to 10 degrees warmer."
       },
       {
         "day": "Wed",
+        "icon": "wind",
+        "temp_text": "Below normal",
+        "text": "Breezy as a weak system passes."
+      },
+      {
+        "day": "Thu",
         "icon": "sun",
         "temp_text": "Near normal",
-        "text": "Mostly sunny. A slight chance of mountain snow showers early."
+        "text": "Mostly sunny and milder."
       }
     ],
     "snowpack": [
       {
         "station": "Taos Ski Valley",
         "elev": "11,020 ft",
-        "depth": "18 in",
+        "depth": "20 in",
         "swe": "4.6 in"
       },
       {
         "station": "Red River",
         "elev": "9,840 ft",
-        "depth": "1 in",
-        "swe": "0.5 in"
+        "depth": "0 in",
+        "swe": "0.4 in"
       },
       {
         "station": "Sipapu",
@@ -373,17 +373,17 @@
       {
         "station": "Angel Fire",
         "elev": "9,330 ft",
-        "depth": "1 in",
-        "swe": "0.4 in"
+        "depth": "0 in",
+        "swe": "0.3 in"
       }
     ],
-    "snow_note": "Saturday start-of-day NRCS SNOTEL readings near each ski area (Taos Powderhorn, Red River Pass #2, Tres Ritos and Palo). No change this week before tonight's snow. Only the high peaks near Taos Ski Valley hold a solid snowpack.",
+    "snow_note": "Sunday start-of-day NRCS SNOTEL readings near each ski area (Taos Powderhorn, Red River Pass #2, Tres Ritos and Palo). Snow was still falling when these were read, so today's totals are not all counted yet. Taos Powderhorn gained 2 inches.",
     "ski_title": "Ski areas",
     "ski_col": "Status",
     "ski": [
       {
         "name": "Sipapu",
-        "status": "Open daily · 4 of 6 lifts · 7 of 45 trails · 16 in base · 1–3 in of new snow expected tonight–Sun",
+        "status": "Open daily · 4 of 6 lifts · 7 of 45 trails · 16 in base · 4 in new in 24 hours",
         "key": true
       },
       {
@@ -411,34 +411,34 @@
         "status": "Planned opening was Fri Dec 11 (check the resort)"
       }
     ],
-    "ski_note": "Sipapu status from its snow report this morning. Other areas are from Thursday's OnTheSnow listing. Resort base depths include man-made snow. Tonight's snow should add a few fresh inches for Sunday.",
+    "ski_note": "Sipapu status from its snow report this morning. Other areas are from Thursday's OnTheSnow listing and do not include this storm. Resort base depths include man-made snow.",
     "panels": [
       {
         "kicker": "Today",
-        "title": "Windy, then a cold front",
+        "title": "Snow ending, roads slick",
         "paras": [
-          "West winds gust 40 to 50 mph along the east slopes of the Sangres and on north-south roads this morning. Watch for strong crosswinds.",
-          "A strong cold front pushes south this afternoon. Highs are 10 to 25 degrees colder than Friday in the north, mostly upper 20s to low 40s."
+          "Snow is coming in heavier than forecast on the east slopes of the Sangres and along I-25. Snow showers taper this afternoon.",
+          "Travel on I-25 from Glorieta Pass to Raton Pass is hazardous. NWS is watching I-40 from Clines Corners to Santa Rosa for a possible upgrade, and closures are possible in eastern New Mexico."
         ]
       },
       {
-        "kicker": "Tonight and Sunday",
-        "title": "Snow on the east side",
+        "kicker": "Tonight and Monday",
+        "title": "Coldest of the season",
         "paras": [
-          "Snow develops near the Sangre de Cristos around midnight and spreads south toward I-40 by Sunday morning. Most of the advisory area gets 2 to 4 inches, with up to 6 inches on the east slopes and southern Sangres.",
-          "Travel on I-25 from Glorieta Pass through Raton Pass and on I-40 in the east could be very difficult Sunday morning. NWS says a warning upgrade is possible if trends continue."
+          "Skies clear tonight over fresh snow. High valleys like Angel Fire drop below zero, and wind chills fall below zero across the north. Cold Weather Advisories are likely.",
+          "Monday is sunny but very cold, with highs in the 20s in the mountains."
         ]
       },
       {
-        "kicker": "Next week",
-        "title": "Coldest nights of the season",
+        "kicker": "Later this week",
+        "title": "Slow warming, breezy at times",
         "paras": [
-          "Sunday night brings widespread teens and single digits, with below zero in high valleys like Angel Fire. Wind chills fall below zero across the north.",
-          "Dry northwest flow holds through Wednesday with slow warming. The next storm may try to cross late in the week, but its track is uncertain."
+          "Tuesday runs 5 to 10 degrees warmer. Weak systems Wednesday and Friday bring wind.",
+          "Friday could bring some snow to northeast New Mexico."
         ]
       }
     ],
-    "sources": "NWS Albuquerque forecast, discussion and Winter Weather Advisory, NRCS SNOTEL, Sipapu snow report, OnTheSnow, NOAA Climate Prediction Center.",
+    "sources": "NWS Albuquerque forecast, discussion and Winter Storm Warning, NRCS SNOTEL, Sipapu snow report, OnTheSnow, NOAA Climate Prediction Center.",
     "town_title": "Mountain towns",
     "tables": [
       {
@@ -454,28 +454,28 @@
               "name": "I-25 north",
               "sub": "Raton Pass – Las Vegas"
             },
-            "Windy this morning · snow and slick roads tonight–Sun (advisory)"
+            "Winter Storm Warning until 5 PM · snow-covered, hazardous"
           ],
           [
             {
               "name": "I-25 central",
               "sub": "Las Vegas – Santa Fe – Albuquerque"
             },
-            "Snow and slick spots near Glorieta Pass tonight–Sun"
+            "Warning through Glorieta Pass · advisory for Santa Fe"
           ],
           [
             {
               "name": "I-25 south",
               "sub": "Albuquerque – Las Cruces"
             },
-            "Dry and colder"
+            "Mostly dry and cold"
           ],
           [
             {
               "name": "I-40 east",
               "sub": "Texas line – Clines Corners – Albuquerque"
             },
-            "Snow Sun morning · possible closures"
+            "Snow and slick spots · possible closures"
           ],
           [
             {
@@ -489,7 +489,7 @@
               "name": "Mountain highways",
               "sub": "NM-518, US-64, NM-434, NM-38, NM-75, NM-150, NM-68"
             },
-            "Gusty this morning · snow tonight–Sun, heaviest on NM-518 and NM-434"
+            "Snow-packed in spots · snow ending this afternoon · icy tonight"
           ]
         ],
         "key_rows": [
@@ -498,7 +498,7 @@
           3,
           5
         ],
-        "note": "The NMRoads map did not load this morning. Conditions are based on the National Weather Service forecast and Winter Weather Advisory. Plan mountain travel before Saturday evening or after Sunday afternoon, and call 511 for the latest."
+        "note": "The NMRoads event list and map did not load this morning. Conditions are based on the National Weather Service forecast and warnings. Roads stay icy tonight as temperatures drop below zero. Call 511 for the latest."
       }
     ]
   }
