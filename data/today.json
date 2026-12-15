@@ -1,7 +1,7 @@
 {
   "east_texas": {
     "date_label": "Tuesday, Dec 15, 2026",
-    "issued": "6:45 AM CST",
+    "issued": "7:55 AM CST",
     "chips": [
       {
         "text": "Sunny and cool today",
@@ -19,7 +19,7 @@
     "hi": 52,
     "lo": 32,
     "headline": "Sunny and cool today, windy Wednesday, coldest morning Thursday",
-    "summary": "A cold, clear start gives way to full sun with highs in the low 50s and a light west breeze. Tonight is clear with lows near freezing. South winds pick up Wednesday with gusts near 30 mph, then a dry front brings the coldest morning of the week Thursday.",
+    "summary": "Towns dropped to near 29 to 30 this morning, colder in rural spots. Full sun follows, with highs in the low 50s and a light west breeze. Tonight is clear with lows near freezing. South winds pick up Wednesday with gusts near 30 mph, then a dry front brings the coldest morning of the week Thursday.",
     "rain_note": "No rain in the last 24 hours at Tyler. Little or no rain is expected this week, with only a 20% chance of showers Friday night.",
     "hourly": [
       {
@@ -115,9 +115,9 @@
         "p": "Texas outages are small this morning, mostly around Houston, Laredo and Denton. Nothing notable in East Texas."
       },
       {
-        "k": "School closings",
-        "v": "No weather reasons",
-        "p": "Dry, sunny weather through Friday. No weather problems for travel or schools are expected this week."
+        "k": "This morning",
+        "v": "Lows near 29 to 30",
+        "p": "Towns reported lows near 29 to 30 this morning, with frost in rural spots. Thursday morning should be about as cold or colder."
       },
       {
         "k": "Freeze",
@@ -130,7 +130,7 @@
         "kicker": "Today",
         "title": "Sunny and cool",
         "paras": [
-          "Frost in rural spots early, then full sun. Highs reach the low 50s with a light west breeze.",
+          "Towns dropped to near 29 to 30 this morning, with frost in rural spots. Full sun follows, and highs reach the low 50s with a light west breeze.",
           "Clear tonight with lows near freezing, as winds turn to the south."
         ]
       },
@@ -143,7 +143,7 @@
         ]
       }
     ],
-    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, Tyler airport observations, TxDOT DriveTexas, NOAA Climate Prediction Center.",
+    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, Tyler airport observations, local reports, TxDOT DriveTexas, NOAA Climate Prediction Center.",
     "days_note": "High / low the next morning",
     "tables": [
       {
@@ -208,7 +208,7 @@
   },
   "nm": {
     "date_label": "Tuesday, Dec 15, 2026",
-    "issued": "5:45 AM MST",
+    "issued": "6:55 AM MST",
     "chips": [
       {
         "text": "Warmer and lighter winds today",
@@ -236,7 +236,7 @@
       }
     ],
     "headline": "A brief break today, then strong mountain winds before sunrise Wednesday",
-    "summary": "Angel Fire dropped to about 12 below zero this morning. Today is sunny, 5 to 10 degrees warmer and less windy. A fast system late tonight brings gusts over 50 mph to ridge tops and the east slopes of the Sangre de Cristos before sunrise Wednesday, with hazardous crosswinds shifting to the eastern plains. Wednesday night is very cold.",
+    "summary": "Angel Fire dropped to about 12 below zero this morning and Red River to about 10 below. Today is sunny, 5 to 10 degrees warmer and less windy. A fast system late tonight brings gusts over 50 mph to ridge tops and the east slopes of the Sangre de Cristos before sunrise Wednesday, with hazardous crosswinds shifting to the eastern plains. Wednesday night is very cold.",
     "town_cols": [
       "Tue high",
       "Tue night",
@@ -417,7 +417,7 @@
         "kicker": "Today",
         "title": "A calmer, warmer day",
         "paras": [
-          "After a bitter start, with Angel Fire near 12 below, highs reach the mid 30s to mid 40s in the mountain towns.",
+          "After a bitter start, with Angel Fire near 12 below and Red River near 10 below, highs reach the mid 30s to mid 40s in the mountain towns.",
           "Winds stay lighter than recent days and skies stay clear."
         ]
       },
@@ -438,7 +438,7 @@
         ]
       }
     ],
-    "sources": "NWS Albuquerque forecast and discussion, Angel Fire airport observations, NRCS SNOTEL, Sipapu snow report, NMRoads, NOAA Climate Prediction Center.",
+    "sources": "NWS Albuquerque forecast and discussion, Angel Fire airport observations, local reports, NRCS SNOTEL, Sipapu snow report, NMRoads, NOAA Climate Prediction Center.",
     "town_title": "Mountain towns",
     "tables": [
       {
