@@ -1,7 +1,7 @@
 {
   "east_texas": {
     "date_label": "Tuesday, Dec 15, 2026",
-    "issued": "7:55 AM CST",
+    "issued": "8:00 AM CST",
     "chips": [
       {
         "text": "Sunny and cool today",
@@ -19,7 +19,7 @@
     "hi": 52,
     "lo": 32,
     "headline": "Sunny and cool today, windy Wednesday, coldest morning Thursday",
-    "summary": "Towns dropped to near 29 to 30 this morning, colder in rural spots. Full sun follows, with highs in the low 50s and a light west breeze. Tonight is clear with lows near freezing. South winds pick up Wednesday with gusts near 30 mph, then a dry front brings the coldest morning of the week Thursday.",
+    "summary": "Lows this morning reached 27 at Nacogdoches and Palestine and the upper 20s to low 30s elsewhere, with frost in rural spots. Full sun follows, with highs in the low 50s and a light west breeze. Tonight is clear with lows near freezing. South winds pick up Wednesday with gusts near 30 mph, then a dry front brings the coldest morning of the week Thursday.",
     "rain_note": "No rain in the last 24 hours at Tyler. Little or no rain is expected this week, with only a 20% chance of showers Friday night.",
     "hourly": [
       {
@@ -116,8 +116,8 @@
       },
       {
         "k": "This morning",
-        "v": "Lows near 29 to 30",
-        "p": "Towns reported lows near 29 to 30 this morning, with frost in rural spots. Thursday morning should be about as cold or colder."
+        "v": "Coldest 27 at Nacogdoches",
+        "p": "At 7 AM it was 27 at Nacogdoches and Palestine, 28 at Henderson, 29 at Longview, and 31 at Lufkin, Mineola and Paris. Tyler was 33. Thursday morning should be about as cold or colder."
       },
       {
         "k": "Freeze",
@@ -130,7 +130,7 @@
         "kicker": "Today",
         "title": "Sunny and cool",
         "paras": [
-          "Towns dropped to near 29 to 30 this morning, with frost in rural spots. Full sun follows, and highs reach the low 50s with a light west breeze.",
+          "Lows this morning reached the upper 20s to low 30s, coldest at Nacogdoches and Palestine at 27, with frost in rural spots. Full sun follows, and highs reach the low 50s with a light west breeze.",
           "Clear tonight with lows near freezing, as winds turn to the south."
         ]
       },
@@ -143,7 +143,7 @@
         ]
       }
     ],
-    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, Tyler airport observations, local reports, TxDOT DriveTexas, NOAA Climate Prediction Center.",
+    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, NWS weather roundups, Tyler airport observations, local reports, TxDOT DriveTexas, NOAA Climate Prediction Center.",
     "days_note": "High / low the next morning",
     "tables": [
       {
