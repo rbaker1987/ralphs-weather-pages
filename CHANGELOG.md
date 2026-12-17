@@ -11,6 +11,7 @@
 
 ### Added
 
+- Christmas week cards on both daily pages: East Texas gets storms Tuesday night, Dec 22, then the Christmas Eve and Christmas morning freeze odds and low snow chances; the NM page gets the Monday night to Wednesday winter storm, mountain snow amounts, road impacts and the cold that follows.
 - CLAUDE.md with the agent map: which shared agent handles each kind of work, and a changelog entry inside every PR (#1).
 - tools/validate.py, a standard-library check of today.json and the built pages (fields, icons, private words, page drift, broken local links), plus a .gitignore that keeps Python cache files out; a stray render.py cache file from #7 is removed (#2).
 - Rule in `CLAUDE.md` to resolve review comments before a PR is merged or handed back: address each comment, mark each addressed review conversation resolved, and reply under comments in the PR's main conversation (#6).
