@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Friday, Dec 18 refresh of both daily pages ahead of Christmas week: East Texas now has the Storm Prediction Center's latest Tuesday severe area (Ark-La-Tex south toward Houston, afternoon into Tuesday night), Christmas Eve freeze lows and the small snow chances to the north; the NM page has NWS Albuquerque's Monday night to Wednesday winter storm timing, snow amounts, wind, road timing and updated snowpack and ski reports.
+
 ### Fixed
 
 - NM page: the top of the page now opens with the day's highs across the mountain towns, worked out from the town table, so a visitor sees today's temperatures first. A big low from the forecast (like Saturday night's) now shows at the medium size so it isn't read as today's temperature. On phones the town table now keeps today's high and hides tonight's low instead (#7).
