@@ -141,6 +141,15 @@
           "Wednesday is milder but windy from the south, with gusts near 30 mph. A dry front passes Wednesday night.",
           "Thursday morning is the coldest of the week. A warming trend starts this weekend, with 60s by Sunday and Monday."
         ]
+      },
+      {
+        "kicker": "Christmas week",
+        "title": "Storms Tuesday night, then a hard freeze",
+        "paras": [
+          "A strong cold front arrives Tuesday, Dec 22. NWS Shreveport expects showers and thunderstorms ahead of it Tuesday into Tuesday night, and the Storm Prediction Center has a 15% severe risk area over Tyler, Longview and Shreveport. Rain near Tyler looks like about a third of an inch, with heavier totals farther south and east.",
+          "Much colder air follows. Model odds of a freeze are about 3 in 4 at Tyler on Christmas Eve morning and near 60% on Christmas morning. Shreveport is about even odds Christmas Eve and near 2 in 3 Christmas morning. Rural low spots will be colder.",
+          "Snow chances in East Texas are low, about 4% at Tyler. The better chances for a little snow are north in Oklahoma and Arkansas."
+        ]
       }
     ],
     "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, NWS weather roundups, Tyler airport observations, local reports, TxDOT DriveTexas, NOAA Climate Prediction Center.",
@@ -435,6 +444,15 @@
         "paras": [
           "Thursday is quiet and 5 to 10 degrees warmer.",
           "Models disagree on Friday's system, so confidence is low. Strong northwest winds are possible. The weekend looks sunny and milder."
+        ]
+      },
+      {
+        "kicker": "Christmas week",
+        "title": "Winter storm Monday night to Wednesday",
+        "paras": [
+          "NWS Albuquerque expects a winter storm that will affect holiday travel. Wind picks up Monday, with mountain gusts over 60 mph Monday night into Tuesday. Rain and snow start Monday night and turn to all snow Tuesday as much colder air arrives.",
+          "The northern mountains are favored for several inches, with near a foot possible on the higher terrain. Around Sipapu, Taos and the Enchanted Circle, 2 to 4 inches is most likely, and the Weather Service gives about a 1 in 10 chance of 18 inches on the highest peaks. Plan on snow-packed roads, including NM 518, Tuesday and Wednesday. I-25 and I-40 could turn rough Tuesday into Wednesday morning.",
+          "Bitter cold follows. Wednesday highs stay in the teens and 20s with wind chills near zero, and mountain valley lows drop below zero Wednesday night and Christmas Eve morning. Monday morning or Thursday on are the easier travel days."
         ]
       }
     ],
