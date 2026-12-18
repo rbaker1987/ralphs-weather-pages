@@ -4,7 +4,7 @@ Static weather pages for East Texas and the northern New Mexico mountains: plain
 
 ## Agents
 
-Use an agent whenever one fits. These are shared agents from the private `rbaker1987/claude-agents` repo; they aren't installed on the PC yet, so until they are, do the step yourself following the same order. Agents can't call other agents, so the main session (or the routine) runs each chain in order. A repo agent in `.claude/agents` with the same name as a shared one would replace it here; this repo has none.
+Use an agent whenever one fits. These are shared agents from the private `rbaker1987/claude-agents` repo. On the PC they're linked into `.claude/agents` from a local clone, so pulling that repo updates them. In cloud sessions and routines, where they aren't installed, do the step yourself following the same order. Agents can't call other agents, so the main session (or the routine) runs each chain in order. A repo agent in `.claude/agents` with the same name as a shared one would replace it here; this repo has none.
 
 | Work                               | Agent(s), in order                                                                                            |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------- |
