@@ -1,158 +1,158 @@
 {
   "east_texas": {
-    "date_label": "Tuesday, Dec 15, 2026",
-    "issued": "8:00 AM CST",
+    "date_label": "Friday, Dec 18, 2026",
+    "issued": "5:00 PM CST",
     "chips": [
       {
-        "text": "Sunny and cool today",
-        "kind": ""
+        "text": "Frosty start Saturday",
+        "kind": "cold"
       },
       {
-        "text": "Windy Wednesday",
+        "text": "Severe storms possible Tuesday",
         "kind": "watch"
       },
       {
-        "text": "Hard freeze risk Thursday morning",
-        "kind": "watch"
+        "text": "Freeze Christmas Eve morning",
+        "kind": "cold"
       }
     ],
-    "hi": 52,
-    "lo": 32,
-    "headline": "Sunny and cool today, windy Wednesday, coldest morning Thursday",
-    "summary": "Lows this morning reached 27 at Nacogdoches and Palestine and the upper 20s to low 30s elsewhere, with frost in rural spots. Full sun follows, with highs in the low 50s and a light west breeze. Tonight is clear with lows near freezing. South winds pick up Wednesday with gusts near 30 mph, then a dry front brings the coldest morning of the week Thursday.",
-    "rain_note": "No rain in the last 24 hours at Tyler. Little or no rain is expected this week, with only a 20% chance of showers Friday night.",
+    "hi": 59,
+    "lo": 33,
+    "headline": "A quiet, mild weekend, storms Tuesday, then a freeze for Christmas Eve",
+    "summary": "Clear and calm tonight, with lows near freezing and frost across East Texas, coldest in northeast Texas. Saturday is sunny with highs near 60. South winds bring warmer, more humid air Sunday and Monday. A strong cold front Tuesday brings storms that could be severe from the Red River south toward Houston, then the coldest air of the season arrives in time for Christmas Eve.",
+    "rain_note": "Dry through Sunday. Showers reach Deep East Texas Sunday night and spread north Monday night. Storms likely Tuesday and Tuesday night (60% at Tyler).",
     "hourly": [
       {
-        "time": "8 AM",
+        "time": "Midnight",
+        "icon": "moon",
+        "temp": 38,
+        "sky": "Clear, 0%",
+        "wind": "Calm"
+      },
+      {
+        "time": "3 AM",
+        "icon": "moon",
+        "temp": 35,
+        "sky": "Clear, 0%",
+        "wind": "Calm"
+      },
+      {
+        "time": "6 AM",
         "icon": "sun",
         "temp": 33,
+        "sky": "Sunny, frost, 0%",
+        "wind": "Calm"
+      },
+      {
+        "time": "9 AM",
+        "icon": "sun",
+        "temp": 39,
         "sky": "Sunny, 0%",
-        "wind": "NW 5 to 10 mph"
+        "wind": "Calm"
       },
       {
         "time": "Noon",
         "icon": "sun",
-        "temp": 47,
+        "temp": 55,
         "sky": "Sunny, 0%",
-        "wind": "W 5 to 10 mph"
+        "wind": "S 5 mph"
       },
       {
         "time": "3 PM",
         "icon": "sun",
-        "temp": 52,
+        "temp": 60,
         "sky": "Sunny, 0%",
-        "wind": "W 10 mph"
-      },
-      {
-        "time": "6 PM",
-        "icon": "moon",
-        "temp": 45,
-        "sky": "Clear, 0%",
-        "wind": "SW 5 mph"
-      },
-      {
-        "time": "9 PM",
-        "icon": "moon",
-        "temp": 39,
-        "sky": "Clear, 0%",
-        "wind": "S 5 to 10 mph"
-      },
-      {
-        "time": "6 AM Wed",
-        "icon": "moon",
-        "temp": 33,
-        "sky": "Clear, 0%",
-        "wind": "S 10 mph, gusts 20"
+        "wind": "S 5 mph"
       }
     ],
     "days": [
       {
-        "day": "Tue",
+        "day": "Sat",
         "icon": "sun",
-        "hi": 52,
-        "lo": 32,
+        "hi": 59,
+        "lo": 38,
+        "text": "Sunny after a frosty start. Light south breeze."
+      },
+      {
+        "day": "Sun",
+        "icon": "pcloud",
+        "hi": 63,
+        "lo": 49,
+        "text": "Mostly sunny and milder. Clouds increase at night."
+      },
+      {
+        "day": "Mon",
+        "icon": "cloud",
+        "hi": 67,
+        "lo": 57,
+        "text": "Mostly cloudy and breezy. A 20% chance of afternoon showers."
+      },
+      {
+        "day": "Tue",
+        "icon": "storm",
+        "hi": 71,
+        "lo": 45,
         "flag": true,
-        "text": "Sunny and cool. Clear and near freezing tonight."
+        "text": "Storms likely, 60%. Some could be severe afternoon and night."
       },
       {
         "day": "Wed",
         "icon": "wind",
-        "hi": 59,
-        "lo": 37,
-        "text": "Sunny and windy. South gusts near 30 mph."
-      },
-      {
-        "day": "Thu",
-        "icon": "sun",
-        "hi": 56,
+        "hi": 53,
         "lo": 29,
-        "text": "Sunny after a dry front. Cold and clear at night."
-      },
-      {
-        "day": "Fri",
-        "icon": "sun",
-        "hi": 54,
-        "lo": 32,
-        "text": "Sunny. A 20% chance of showers at night."
-      },
-      {
-        "day": "Sat",
-        "icon": "sun",
-        "hi": 55,
-        "lo": 35,
-        "text": "Sunny and cool."
+        "text": "Much colder and windy after the front. A freeze at night."
       }
     ],
     "facts": [
       {
-        "k": "Wind",
-        "v": "Gusts near 30 mph Wednesday",
-        "p": "South winds 10 to 20 mph Wednesday ahead of a dry front. Low humidity and gusty winds raise grass fire concerns, mostly west of the area."
+        "k": "Severe risk",
+        "v": "15% area Tuesday",
+        "p": "The Storm Prediction Center's Friday outlook covers East Texas from the Red River south toward Houston for Tuesday afternoon and evening, with damaging wind, isolated large hail and a few tornadoes possible."
       },
       {
-        "k": "Power",
-        "v": "About 4,600 out statewide",
-        "p": "Texas outages are small this morning, mostly around Houston, Laredo and Denton. Nothing notable in East Texas."
-      },
-      {
-        "k": "This morning",
-        "v": "Coldest 27 at Nacogdoches",
-        "p": "At 7 AM it was 27 at Nacogdoches and Palestine, 28 at Henderson, 29 at Longview, and 31 at Lufkin, Mineola and Paris. Tyler was 33. Thursday morning should be about as cold or colder."
+        "k": "Rain",
+        "v": "About 1/4 to 1/3 inch",
+        "p": "Model guidance has about a quarter to a third of an inch around Tyler, with more toward Deep East Texas and the upper Texas coast, where WPC has up to an inch."
       },
       {
         "k": "Freeze",
-        "v": "Near 29 Thursday morning",
-        "p": "Thursday is the coldest morning, near 29 in Tyler and colder in rural low spots. Tonight and Friday night are near freezing too."
+        "v": "29 at Tyler Christmas Eve",
+        "p": "NWS lows Thursday morning are 29 at Tyler and 28 at Texarkana, colder in rural low spots. Model guidance has Christmas morning near freezing again."
+      },
+      {
+        "k": "Snow chance",
+        "v": "Low, but not zero",
+        "p": "No snow is in the East Texas forecast. NWS Shreveport said Thursday a white Christmas is a non-zero chance. Better odds sit north in Oklahoma and the Arkansas Ozarks."
       }
     ],
     "panels": [
       {
-        "kicker": "Today",
-        "title": "Sunny and cool",
+        "kicker": "Tonight and Saturday",
+        "title": "Frost, then sunshine",
         "paras": [
-          "Lows this morning reached the upper 20s to low 30s, coldest at Nacogdoches and Palestine at 27, with frost in rural spots. Full sun follows, and highs reach the low 50s with a light west breeze.",
-          "Clear tonight with lows near freezing, as winds turn to the south."
+          "Clear skies and calm winds let temperatures drop fast tonight. Lows reach 31 to 34 across most of East Texas, near 30 at Texarkana and the mid 20s in southeast Oklahoma and southwest Arkansas, with frost in rural areas.",
+          "Saturday is sunny with highs in the mid to upper 50s in northeast Texas and near 60 around Tyler, Longview and Lufkin."
         ]
       },
       {
-        "kicker": "This week",
-        "title": "Windy Wednesday, cold Thursday",
+        "kicker": "Sunday and Monday",
+        "title": "Warmer and more humid",
         "paras": [
-          "Wednesday is milder but windy from the south, with gusts near 30 mph. A dry front passes Wednesday night.",
-          "Thursday morning is the coldest of the week. A warming trend starts this weekend, with 60s by Sunday and Monday."
+          "South winds return Sunday, with highs in the 60s and clouds building in from the Gulf. Showers reach Deep East Texas Sunday night as a low forms along the South Texas coast.",
+          "Monday is cloudy, breezy and mild, with highs in the upper 60s and lows only in the 50s. Rain chances spread north Monday night."
         ]
       },
       {
         "kicker": "Christmas week",
-        "title": "Storms Tuesday night, then a hard freeze",
+        "title": "Storms Tuesday, then a freeze for Christmas Eve",
         "paras": [
-          "A strong cold front arrives Tuesday, Dec 22. NWS Shreveport expects showers and thunderstorms ahead of it Tuesday into Tuesday night, and the Storm Prediction Center has a 15% severe risk area over Tyler, Longview and Shreveport. Rain near Tyler looks like about a third of an inch, with heavier totals farther south and east.",
-          "Much colder air follows. Model odds of a freeze are about 3 in 4 at Tyler on Christmas Eve morning and near 60% on Christmas morning. Shreveport is about even odds Christmas Eve and near 2 in 3 Christmas morning. Rural low spots will be colder.",
-          "Snow chances in East Texas are low, about 4% at Tyler. The better chances for a little snow are north in Oklahoma and Arkansas."
+          "A strong cold front arrives Tuesday, Dec 22. The Storm Prediction Center's Friday outlook has a 15% severe area from the Ark-La-Tex south toward Houston, so all of East Texas is in it, and the system has trended deeper, slower and farther south. NWS Shreveport expects storms to grow during the afternoon and continue into Tuesday night, with large hail, damaging wind and isolated tornadoes possible. Tyler is near 71 before the front with a 60% storm chance Tuesday and Tuesday night.",
+          "Storms clear east early Wednesday, and Wednesday turns windy and much colder with highs in the low 50s. Christmas Eve morning is the coldest, with NWS lows of 29 at Tyler and 28 at Texarkana and colder in rural low spots. Model guidance keeps Christmas Day dry and sunny after another near-freezing start.",
+          "Snow is not in the East Texas forecast, but it is not out of the picture. NWS Shreveport said Thursday the WPC showed small winter weather odds for parts of the region early Christmas Eve. NWS Norman has light snow possible in northern Oklahoma, and NWS Little Rock puts the chance of measurable snow near 40% in the Arkansas higher elevations by Christmas Eve."
         ]
       }
     ],
-    "sources": "NWS Shreveport forecast and discussion, NWS Fort Worth, NWS weather roundups, Tyler airport observations, local reports, TxDOT DriveTexas, NOAA Climate Prediction Center.",
+    "sources": "NWS Shreveport forecast and discussion, Tyler point and hourly forecasts, NWS Norman, Little Rock and Tulsa discussions, Storm Prediction Center Day 4-8 outlook, model guidance for rain totals and Christmas morning.",
     "days_note": "High / low the next morning",
     "tables": [
       {
@@ -166,212 +166,214 @@
         "rows": [
           [
             {
-              "name": "Wednesday",
-              "sub": "clear, south breeze"
+              "name": "Saturday",
+              "sub": "clear and calm, frost"
             },
             "32–35°",
-            "29–32°"
+            "28–32°"
           ],
           [
             {
-              "name": "Thursday",
-              "sub": "clear after a dry front"
+              "name": "Sunday",
+              "sub": "clear, light south wind"
+            },
+            "37–40°",
+            "33–37°"
+          ],
+          [
+            {
+              "name": "Wednesday",
+              "sub": "storms ending, front passing"
+            },
+            "44–47°",
+            "42–46°"
+          ],
+          [
+            {
+              "name": "Christmas Eve",
+              "sub": "clear, gusty northwest wind"
             },
             "28–31°",
             "24–28°"
           ],
           [
             {
-              "name": "Friday",
-              "sub": "clear and calm"
+              "name": "Christmas Day",
+              "sub": "clear, lighter wind"
             },
-            "30–33°",
-            "27–30°"
-          ],
-          [
-            {
-              "name": "Saturday",
-              "sub": "a few clouds"
-            },
-            "31–34°",
-            "28–31°"
-          ],
-          [
-            {
-              "name": "Sunday",
-              "sub": "mostly clear"
-            },
-            "34–37°",
-            "31–34°"
+            "29–33°",
+            "25–29°"
           ]
         ],
         "key_rows": [
-          1
+          3
         ],
-        "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek bottoms and open fields, which can run several degrees colder on calm, clear nights. Ranges are built around NWS lows of 32, 37, 29, 32 and 35."
+        "note": "In town means Tyler and other built-up areas. Low spots means rural valleys, creek bottoms and open fields, which run several degrees colder on calm, clear nights. Ranges are built around NWS lows of 33, 38, 45 and 29 at Tyler. Christmas Day is beyond the NWS forecast, so that row comes from model guidance (28 to 32 at Tyler)."
       }
     ],
-    "hi_label": "High today",
+    "hi_label": "High Saturday",
     "lo_label": "Low tonight",
-    "hourly_title": "Today and tonight"
+    "hourly_title": "Tonight and Saturday"
   },
   "nm": {
-    "date_label": "Tuesday, Dec 15, 2026",
-    "issued": "6:55 AM MST",
+    "date_label": "Friday, Dec 18, 2026",
+    "issued": "4:00 PM MST",
     "chips": [
       {
-        "text": "Warmer and lighter winds today",
+        "text": "Mild, quiet weekend",
         "kind": ""
       },
       {
-        "text": "Strong east-slope gusts late tonight",
+        "text": "Winter storm Mon night to Wed",
         "kind": "watch"
       },
       {
-        "text": "Very cold Wednesday night",
-        "kind": "watch"
+        "text": "Bitter cold Tue night to Thu",
+        "kind": "cold"
       }
     ],
     "hero": [
       {
         "style": "big-cold",
-        "value": "-12°",
-        "label": "Angel Fire|Low this morning"
+        "value": "6°",
+        "label": "Angel Fire|Low tonight"
       },
       {
         "style": "side",
-        "value": "50+ mph",
-        "label": "Wednesday early|Gusts on ridge tops and east slopes"
+        "value": "45–60 mph",
+        "label": "Monday and Tuesday|Gusts ahead of the storm"
       }
     ],
-    "headline": "A brief break today, then strong mountain winds before sunrise Wednesday",
-    "summary": "Angel Fire dropped to about 12 below zero this morning and Red River to about 10 below. Today is sunny, 5 to 10 degrees warmer and less windy. A fast system late tonight brings gusts over 50 mph to ridge tops and the east slopes of the Sangre de Cristos before sunrise Wednesday, with hazardous crosswinds shifting to the eastern plains. Wednesday night is very cold.",
+    "headline": "A mild weekend, then a winter storm with wind, snow and bitter cold Monday night to Wednesday",
+    "summary": "The weekend is dry with light winds, and Sunday is the warmest day, 7 to 18 degrees above normal. Strong southwest winds build Monday, then rain and snow break out Monday night and turn to all snow Tuesday as much colder air arrives. NWS Albuquerque expects a few to several inches in the mountains and slick roads through Wednesday, followed by the coldest air of the season.",
     "town_cols": [
-      "Tue high",
-      "Tue night",
-      "Wed high",
-      "Wed night"
+      "Fri high",
+      "Fri night",
+      "Sat high",
+      "Sat night"
     ],
     "towns": [
       {
         "name": "Red River",
         "elev": "8,650 ft",
-        "d1_hi": 34,
-        "n1_lo": 14,
+        "d1_hi": 37,
+        "n1_lo": 15,
         "pop": 0,
-        "d2_hi": 29,
-        "n2_lo": 13
+        "d2_hi": 44,
+        "n2_lo": 20
       },
       {
         "name": "Angel Fire",
         "elev": "8,400 ft",
-        "d1_hi": 37,
-        "n1_lo": 10,
+        "d1_hi": 41,
+        "n1_lo": 6,
         "pop": 0,
-        "d2_hi": 34,
-        "n2_lo": 5,
+        "d2_hi": 48,
+        "n2_lo": 8,
         "key": true
       },
       {
         "name": "Questa",
         "elev": "7,500 ft",
-        "d1_hi": 39,
-        "n1_lo": 16,
+        "d1_hi": 43,
+        "n1_lo": 18,
         "pop": 0,
-        "d2_hi": 36,
-        "n2_lo": 17
+        "d2_hi": 50,
+        "n2_lo": 24
       },
       {
         "name": "Chama",
         "elev": "7,900 ft",
-        "d1_hi": 35,
-        "n1_lo": 12,
+        "d1_hi": 40,
+        "n1_lo": 18,
         "pop": 0,
-        "d2_hi": 33,
-        "n2_lo": 14
+        "d2_hi": 46,
+        "n2_lo": 20
       },
       {
         "name": "Taos",
         "elev": "6,970 ft",
-        "d1_hi": 39,
-        "n1_lo": 15,
+        "d1_hi": 44,
+        "n1_lo": 13,
         "pop": 0,
-        "d2_hi": 39,
-        "n2_lo": 15
+        "d2_hi": 51,
+        "n2_lo": 16
       },
       {
         "name": "Mora",
         "elev": "7,200 ft",
-        "d1_hi": 46,
-        "n1_lo": 20,
+        "d1_hi": 47,
+        "n1_lo": 21,
         "pop": 0,
-        "d2_hi": 41,
-        "n2_lo": 13
+        "d2_hi": 58,
+        "n2_lo": 25
       },
       {
         "name": "Pecos",
         "elev": "6,900 ft",
-        "d1_hi": 41,
+        "d1_hi": 43,
         "n1_lo": 20,
         "pop": 0,
-        "d2_hi": 40,
-        "n2_lo": 15
+        "d2_hi": 55,
+        "n2_lo": 25
       },
       {
         "name": "Los Alamos",
         "elev": "7,300 ft",
-        "d1_hi": 38,
-        "n1_lo": 23,
+        "d1_hi": 42,
+        "n1_lo": 28,
         "pop": 0,
-        "d2_hi": 39,
-        "n2_lo": 22
+        "d2_hi": 49,
+        "n2_lo": 30
       }
     ],
     "days": [
       {
-        "day": "Tue",
-        "icon": "sun",
-        "temp_text": "Below normal",
-        "flag": true,
-        "text": "Sunny, warmer and less windy than Monday."
-      },
-      {
-        "day": "Wed",
-        "icon": "wind",
-        "temp_text": "5 to 10 below normal",
-        "text": "Strong northwest winds and crosswinds. A brief dusting possible near the Colorado line."
-      },
-      {
-        "day": "Thu",
-        "icon": "sun",
-        "temp_text": "Near normal",
-        "text": "Sunny and calmer, 5 to 10 degrees warmer."
-      },
-      {
-        "day": "Fri",
-        "icon": "pcloud",
-        "temp_text": "Uncertain",
-        "text": "Another system nears. Models disagree on its track, so strong winds are possible."
-      },
-      {
         "day": "Sat",
         "icon": "sun",
         "temp_text": "Above normal",
-        "text": "Sunny and milder."
+        "text": "Sunny and milder with light winds."
+      },
+      {
+        "day": "Sun",
+        "icon": "sun",
+        "temp_text": "Well above normal",
+        "text": "Sunny and the warmest day of the week."
+      },
+      {
+        "day": "Mon",
+        "icon": "wind",
+        "temp_text": "Above normal",
+        "text": "Strong southwest winds, mountain gusts 50 to 60 mph. Rain and snow start at night."
+      },
+      {
+        "day": "Tue",
+        "icon": "snow",
+        "temp_text": "Much colder",
+        "temp_kind": "l",
+        "flag": true,
+        "text": "Snow and blowing snow. Wind chills in the teens and 20s by afternoon."
+      },
+      {
+        "day": "Wed",
+        "icon": "snow",
+        "temp_text": "15 to 25 below normal",
+        "temp_kind": "l",
+        "text": "Lingering light snow, highs in the teens and 20s. Coldest night follows."
       }
     ],
     "snowpack": [
       {
         "station": "Taos Ski Valley",
         "elev": "11,020 ft",
-        "depth": "20 in",
-        "swe": "4.7 in"
+        "depth": "19 in",
+        "swe": "4.8 in"
       },
       {
         "station": "Red River",
         "elev": "9,840 ft",
-        "depth": "2 in",
-        "swe": "0.4 in"
+        "depth": "3 in",
+        "swe": "0.6 in"
       },
       {
         "station": "Sipapu",
@@ -386,18 +388,18 @@
         "swe": "0.5 in"
       }
     ],
-    "snow_note": "Tuesday start-of-day NRCS SNOTEL readings near each ski area (Taos Powderhorn, Red River Pass #2, Tres Ritos and Palo). Palo is from Monday because Tuesday's reading had not posted. Taos Powderhorn is at 81% of median water content. The lower stations are well below normal.",
+    "snow_note": "NRCS SNOTEL readings near each ski area (Taos Powderhorn, Red River Pass #2, Tres Ritos and Palo). Taos Powderhorn and Red River Pass #2 are Friday start-of-day readings; Tres Ritos and Palo are Tuesday's, and the higher stations changed little since then. Taos Powderhorn is at 75% of median water content, and Red River Pass #2 is about a third of normal depth for the date.",
     "ski_title": "Ski areas",
     "ski_col": "Status",
     "ski": [
       {
         "name": "Sipapu",
-        "status": "Open daily · 4 of 6 lifts · 8 of 45 trails · 16 in base · 4 in new in 72 hours",
+        "status": "Open daily · 4 of 6 lifts · 9 of 45 trails (Thu report)",
         "key": true
       },
       {
         "name": "Taos Ski Valley",
-        "status": "Open · 4 of 13 lifts · 27 in base (last week's report)"
+        "status": "Open · 9 of 14 lifts (Wed report)"
       },
       {
         "name": "Ski Santa Fe",
@@ -405,58 +407,49 @@
       },
       {
         "name": "Red River",
-        "status": "Check the resort · 10–16 in base (last week's report)"
-      },
-      {
-        "name": "Pajarito",
-        "status": "Check the resort · 12 in base (last week's report)"
-      },
-      {
-        "name": "Sandia Peak",
-        "status": "Check the resort · 8 in base (last week's report)"
+        "status": "Open · 4 of 7 lifts · 11 of 64 trails (Mon report)"
       },
       {
         "name": "Angel Fire",
-        "status": "Planned opening was Fri Dec 11 (check the resort)"
+        "status": "Open · 5 of 8 lifts · 8 of 96 trails (Mon report)"
+      },
+      {
+        "name": "Pajarito",
+        "status": "12 in base (last week's report)"
+      },
+      {
+        "name": "Sandia Peak",
+        "status": "8 in base (last week's report)"
       }
     ],
-    "ski_note": "Sipapu status from its snow report this morning. Other areas are from last week's OnTheSnow listing. No new snow is forecast through Saturday. Resort base depths include man-made snow.",
+    "ski_note": "Lift and trail counts come from each resort's latest posted report, so check the resort before you go. Monday night to Wednesday's storm should help thin lower-mountain bases. Resort base depths include man-made snow.",
     "panels": [
       {
-        "kicker": "Today",
-        "title": "A calmer, warmer day",
+        "kicker": "Weekend",
+        "title": "Dry, mild and calm",
         "paras": [
-          "After a bitter start, with Angel Fire near 12 below and Red River near 10 below, highs reach the mid 30s to mid 40s in the mountain towns.",
-          "Winds stay lighter than recent days and skies stay clear."
+          "A ridge of high pressure passes over the weekend with sunshine and light winds. Highs reach the mid 40s to upper 50s in the mountain towns Saturday, a little warmer Sunday.",
+          "Nights stay cold in the valleys, near 6 at Angel Fire tonight and near 8 Saturday night."
         ]
       },
       {
-        "kicker": "Tonight and Wednesday",
-        "title": "Mountain wind and colder air",
+        "kicker": "Monday",
+        "title": "Wind comes first",
         "paras": [
-          "Gusts over 50 mph are likely on ridge tops and the east slopes of the Sangre de Cristos from midnight to 8 AM Wednesday, with gusts over 60 possible on the higher peaks. Wind Advisories may be issued.",
-          "Crosswinds shift to the eastern plains during the day. Wednesday night turns very cold under clear skies, near 5 at Angel Fire."
-        ]
-      },
-      {
-        "kicker": "Late week",
-        "title": "Calmer Thursday, uncertain Friday",
-        "paras": [
-          "Thursday is quiet and 5 to 10 degrees warmer.",
-          "Models disagree on Friday's system, so confidence is low. Strong northwest winds are possible. The weekend looks sunny and milder."
+          "Strong southwest winds arrive Monday ahead of the storm. Gusts of 35 to 50 mph are common, and NWS Albuquerque gives at least a 75% chance of gusts over 55 mph on the Sangre de Cristo and Tusas peaks Monday afternoon and evening."
         ]
       },
       {
         "kicker": "Christmas week",
         "title": "Winter storm Monday night to Wednesday",
         "paras": [
-          "NWS Albuquerque expects a winter storm that will affect holiday travel. Wind picks up Monday, with mountain gusts over 60 mph Monday night into Tuesday. Rain and snow start Monday night and turn to all snow Tuesday as much colder air arrives.",
-          "The northern mountains are favored for several inches, with near a foot possible on the higher terrain. Around Sipapu, Taos and the Enchanted Circle, 2 to 4 inches is most likely, and the Weather Service gives about a 1 in 10 chance of 18 inches on the highest peaks. Plan on snow-packed roads, including NM 518, Tuesday and Wednesday. I-25 and I-40 could turn rough Tuesday into Wednesday morning.",
-          "Bitter cold follows. Wednesday highs stay in the teens and 20s with wind chills near zero, and mountain valley lows drop below zero Wednesday night and Christmas Eve morning. Monday morning or Thursday on are the easier travel days."
+          "Rain and snow break out in the west Monday evening and turn to all snow as a Pacific cold front crosses late Monday night and Tuesday. Tuesday night a backdoor front brings east winds that push snow up the east slopes and across the northeast highlands, and light snow lingers into Wednesday along and east of the central mountains.",
+          "NWS Albuquerque expects a few to several inches in the mountains and a few inches in the upper Rio Grande Valley and northeast highlands. Its high-end case, a 1 in 10 chance, is around 18 inches in the Sangre de Cristo and Tusas Mountains and up to 6 inches in the lower valleys. Models still differ, and a slower storm that closes off over New Mexico would mean more snow.",
+          "Bitter cold follows. Tuesday night lows range from single digits below zero to near 20, with wind chills near zero. Wednesday highs stay in the teens and 20s across the mountains, and Christmas Eve morning is the coldest, with many mountain valleys below zero. Sunday and Monday morning are the easier travel days, then Thursday as roads improve."
         ]
       }
     ],
-    "sources": "NWS Albuquerque forecast and discussion, Angel Fire airport observations, local reports, NRCS SNOTEL, Sipapu snow report, NMRoads, NOAA Climate Prediction Center.",
+    "sources": "NWS Albuquerque forecast, discussion and special weather statement, NRCS SNOTEL, resort snow reports, NMRoads.",
     "town_title": "Mountain towns",
     "tables": [
       {
@@ -472,49 +465,49 @@
               "name": "I-25 north",
               "sub": "Raton Pass – Las Vegas"
             },
-            "Dry today. Strong north winds and brief snow possible Wed"
+            "Windy Mon, snow Mon night–Wed"
           ],
           [
             {
               "name": "I-25 central",
               "sub": "Las Vegas – Santa Fe – Albuquerque"
             },
-            "Dry. Gusty crosswinds early Wed"
+            "Gusty Mon, snow Tue–Wed"
           ],
           [
             {
               "name": "I-25 south",
               "sub": "Albuquerque – Las Cruces"
             },
-            "Dry"
+            "Damaging gusts Mon–Tue"
           ],
           [
             {
               "name": "I-40 east",
               "sub": "Texas line – Clines Corners – Albuquerque"
             },
-            "Dry. Windy Wednesday"
+            "Snow Tue night–Wed AM"
           ],
           [
             {
               "name": "I-40 west",
               "sub": "Albuquerque – Gallup – Arizona line"
             },
-            "Dry and cold"
+            "Snow Mon night–Tue"
           ],
           [
             {
               "name": "Mountain highways",
               "sub": "NM-518, US-64, NM-434, NM-38, NM-75, NM-150, NM-68"
             },
-            "Dry today. Strong gusts on east slopes before sunrise Wed"
+            "Snow-packed Tue–Wed"
           ]
         ],
         "key_rows": [
-          1,
+          0,
           5
         ],
-        "note": "NMRoads listed no closures or difficult driving this morning. NWS Albuquerque expects gusts of 45 to 55 mph along the east slopes of the Sangre de Cristos around sunrise Wednesday, then hazardous crosswinds over the eastern plains. High-profile vehicles should plan around Wednesday morning. Call 511 or check NMRoads for the latest."
+        "note": "Roads stay dry through the weekend. NWS Albuquerque says even light snow will make roads slick, and gusts of 45 to 60 mph Monday and Tuesday are dangerous for high-profile vehicles. Its timing for the worst stretches: I-40 west of the Divide Monday night to Tuesday, I-25 northeast of Santa Fe Monday night to Wednesday, and I-40 east of Albuquerque Tuesday night to Wednesday morning. Call 511 or check NMRoads before you go."
       }
     ]
   }
