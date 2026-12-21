@@ -4,6 +4,7 @@
 
 ### Changed
 
+- Monday, Dec 21 refresh of both daily pages ahead of Tuesday's storms: East Texas now has the Storm Prediction Center's Slight risk for all of East Texas Tuesday afternoon and night, NWS Shreveport's storm timing, Tyler's hourly Tuesday forecast, and the Christmas Eve hard freeze, plus an explainer on why the risk is higher south of I-20; the NM page has NWS Albuquerque's Winter Storm Warning and advisories with snow amounts, Tuesday and Wednesday highs and lows for the mountain towns, wind, travel by route, Monday's snowpack and ski reports, plus an explainer on why Wednesday night drops below zero.
 - CLAUDE.md's agents line now says the shared agents are linked into the PC's `.claude/agents` folder from a local clone of `claude-agents` (done Dec 18), so pulling that repo updates them; cloud sessions and routines still do each step themselves.
 - Friday, Dec 18 refresh of both daily pages ahead of Christmas week: East Texas now has the Storm Prediction Center's latest Tuesday severe area (Ark-La-Tex south toward Houston, afternoon into Tuesday night), Christmas Eve freeze lows and the small snow chances to the north; the NM page has NWS Albuquerque's Monday night to Wednesday winter storm timing, snow amounts, wind, road timing and updated snowpack and ski reports.
 
