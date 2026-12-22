@@ -431,7 +431,7 @@
         "kicker": "Today",
         "title": "Snow and wind arrive",
         "paras": [
-          "Snow showers spread across the northern mountains today as a strong cold front crossed. Local reports near Sipapu showed about 6 inches of new snow by late morning and 8 inches around midday. Reports to NWS Albuquerque this morning included 2 inches at the Angel Fire ski area and 4 inches in Santa Fe.",
+          "Snow showers spread across the northern mountains today as a strong cold front crossed. Local reports near Sipapu showed about 6 inches of new snow by late morning and 8 inches around midday. SNOTEL estimates that NWS Albuquerque logged around 11 AM to noon had 9 inches at Rio Santa Barbara, 7 near Ski Santa Fe, 4 at Tres Ritos and Taos Pueblo, 3 at Taos Powderhorn and Gallegos Peak, and 2 at Tolby near Eagle Nest and near Pajarito.",
           "Crosswinds gust 40 to 50 mph in many places this afternoon and around 60 mph in the south central mountains, with blowing snow in the high country."
         ]
       },
@@ -460,7 +460,7 @@
         ]
       }
     ],
-    "sources": "NWS Albuquerque forecast discussion (Tue 12:29 PM), winter weather message (Tue 1:48 PM), storm reports and point forecasts (Tue 2:15 PM), local new snow reports near Sipapu (Tue late morning and midday), NRCS SNOTEL, OnTheSnow resort listing.",
+    "sources": "NWS Albuquerque forecast discussion (Tue 12:29 PM), winter weather message (Tue 1:48 PM), SNOTEL storm reports (Tue 1:24 PM) and point forecasts (Tue 2:15 PM), local new snow reports near Sipapu (Tue late morning and midday), NRCS SNOTEL, OnTheSnow resort listing.",
     "town_title": "Mountain towns",
     "tables": [
       {
