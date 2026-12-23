@@ -11,6 +11,7 @@
 
 ### Fixed
 
+- Phones: both daily pages and the home page read more easily at phone width (checked at 360 and 412 px). The four page links share one row under a smaller logo, section notes sit under their titles, each day in the week ahead puts its words across the full width under the day and temperatures, the key fact cards stack one per row, and the hourly cards go two across on the narrowest phones. Layout lives in `assets/style.css`, so the daily rebuilds keep it.
 - NM page: the top of the page now opens with the day's highs across the mountain towns, worked out from the town table, so a visitor sees today's temperatures first. A big low from the forecast (like Saturday night's) now shows at the medium size so it isn't read as today's temperature. On phones the town table now keeps today's high and hides tonight's low instead (#7).
 - Logo: the words are now drawn as shapes in the Anton font (SIL Open Font License), so the logo looks the same on every device and no longer depends on Impact being installed. Phones without Impact (Android, Linux) used to show "RALPH'S WEATHE", with the first word running into the lightning bolt.
 - Contrast: menu links, the orange page label, panel headers, footer buttons, fact cards and the red high temperatures now meet the WCAG AA contrast level for small text. The current page in the menu is bold with a yellow underline.
