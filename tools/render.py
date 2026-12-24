@@ -236,7 +236,7 @@ def table_panels(tables):
 
 
 def east_texas(d):
-    b = [mast("Ralph's Weather", "East Texas Weather", "Tyler · Smith County area", d["date_label"], d["issued"]),
+    b = [mast("Ralph's Weather", "East Texas Weather", "East Texas", d["date_label"], d["issued"]),
          live("et", d["date_label"]),
          chips(d["chips"]),
          hero([{"style": "hi", "value": f'{d["hi"]}°', "label": d.get("hi_label", "High today")},
@@ -257,7 +257,7 @@ def east_texas(d):
     b.append(footer([{"text": "Official alerts: NWS Shreveport", "url": "https://www.weather.gov/shv/"},
                      {"text": "Ralph's Weather on Facebook", "url": "https://www.facebook.com/RalphsWeather/"}], d["sources"]))
     return head("East Texas Weather | Ralph's Weather",
-                "Today's forecast, the week ahead and the outlook for the Tyler and Smith County area.",
+                "Today's forecast, the week ahead and the outlook for East Texas.",
                 "\n\n".join(b), "et")
 
 
