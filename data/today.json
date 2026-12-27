@@ -217,204 +217,203 @@
     "hourly_title": "This afternoon and tonight"
   },
   "nm": {
-    "date_label": "Tuesday, Dec 22, 2026",
-    "issued": "2:15 PM MST",
+    "date_label": "Saturday, Dec 26, 2026",
+    "issued": "4:25 PM MST",
     "chips": [
       {
-        "text": "Winter storm through Wed",
+        "text": "Angel Fire -20 Christmas Eve",
+        "kind": "cold"
+      },
+      {
+        "text": "Dry and milder this week",
+        "kind": ""
+      },
+      {
+        "text": "Storm likely Jan 2–3",
         "kind": "watch"
-      },
-      {
-        "text": "Cold Weather Advisory Wed night",
-        "kind": "cold"
-      },
-      {
-        "text": "Below zero Wed night",
-        "kind": "cold"
       }
     ],
     "hero": [
       {
         "style": "big-cold",
-        "value": "-13°",
-        "label": "Angel Fire|Low Wednesday night"
+        "value": "-20°",
+        "label": "Angel Fire|Low Christmas Eve morning"
       },
       {
         "style": "side",
-        "value": "6–8 in",
-        "label": "Near Sipapu|New snow reported by midday"
+        "value": "-13°",
+        "label": "Angel Fire|NWS forecast low for that night"
       }
     ],
-    "headline": "Snow through Wednesday, then the coldest night of the season",
-    "summary": "Snow showers spread across the northern mountains today behind a strong cold front, and local reports near Sipapu showed 6 to 8 inches of new snow by midday. Lighter snow showers continue tonight and Wednesday under a Winter Storm Warning for the southern Sangres and advisories for the rest of the north. Wednesday night drops well below zero in the mountain valleys.",
+    "headline": "Angel Fire hit -20 on Christmas Eve, the coldest in the lower 48",
+    "summary": "Angel Fire and a spot about 4 miles west of Questa both dropped to -20 early Thursday, Christmas Eve, the lowest reading on the NWS national low list that day. That beat the -13 NWS forecast for Angel Fire by 7 degrees. Now the mountains stay dry and turn milder through New Year's Day before a strong Pacific storm likely brings snow and wind next weekend.",
     "town_cols": [
-      "Tue high",
-      "Tue night",
-      "Wed high",
-      "Wed night"
+      "Sun high",
+      "Sun night",
+      "Mon high",
+      "Mon night"
     ],
     "towns": [
       {
         "name": "Red River",
         "elev": "8,650 ft",
-        "d1_hi": 24,
-        "n1_lo": 1,
-        "pop": 100,
-        "d2_hi": 11,
-        "n2_lo": -11
+        "d1_hi": 34,
+        "n1_lo": 7,
+        "pop": 0,
+        "d2_hi": 34,
+        "n2_lo": 15
       },
       {
         "name": "Angel Fire",
         "elev": "8,400 ft",
-        "d1_hi": 28,
-        "n1_lo": 2,
-        "pop": 90,
-        "d2_hi": 15,
-        "n2_lo": -13,
+        "d1_hi": 37,
+        "n1_lo": 7,
+        "pop": 0,
+        "d2_hi": 36,
+        "n2_lo": 13,
         "key": true
       },
       {
         "name": "Questa",
         "elev": "7,500 ft",
-        "d1_hi": 33,
+        "d1_hi": 42,
         "n1_lo": 7,
-        "pop": 90,
-        "d2_hi": 19,
-        "n2_lo": -8
+        "pop": 0,
+        "d2_hi": 40,
+        "n2_lo": 13
       },
       {
         "name": "Chama",
         "elev": "7,900 ft",
-        "d1_hi": 27,
-        "n1_lo": 7,
-        "pop": 70,
-        "d2_hi": 19,
-        "n2_lo": -8
+        "d1_hi": 38,
+        "n1_lo": 10,
+        "pop": 0,
+        "d2_hi": 40,
+        "n2_lo": 14
       },
       {
         "name": "Taos",
         "elev": "6,970 ft",
-        "d1_hi": 34,
-        "n1_lo": 9,
-        "pop": 70,
-        "d2_hi": 23,
-        "n2_lo": -5
+        "d1_hi": 44,
+        "n1_lo": 6,
+        "pop": 0,
+        "d2_hi": 42,
+        "n2_lo": 14
       },
       {
         "name": "Mora",
         "elev": "7,200 ft",
-        "d1_hi": 37,
-        "n1_lo": 9,
-        "pop": 80,
-        "d2_hi": 21,
-        "n2_lo": 1
+        "d1_hi": 49,
+        "n1_lo": 18,
+        "pop": 0,
+        "d2_hi": 45,
+        "n2_lo": 20
       },
       {
         "name": "Pecos",
         "elev": "6,900 ft",
-        "d1_hi": 34,
-        "n1_lo": 8,
-        "pop": 80,
-        "d2_hi": 23,
-        "n2_lo": 3
+        "d1_hi": 45,
+        "n1_lo": 13,
+        "pop": 0,
+        "d2_hi": 45,
+        "n2_lo": 18
       },
       {
         "name": "Los Alamos",
         "elev": "7,300 ft",
-        "d1_hi": 33,
-        "n1_lo": 13,
-        "pop": 80,
-        "d2_hi": 22,
-        "n2_lo": 5
+        "d1_hi": 42,
+        "n1_lo": 18,
+        "pop": 0,
+        "d2_hi": 40,
+        "n2_lo": 22
       }
     ],
     "days": [
       {
-        "day": "Tue",
-        "icon": "snow",
-        "temp_text": "Falling",
-        "temp_kind": "l",
-        "flag": true,
-        "text": "Snow showers and gusty wind. 6 to 8 inches reported near Sipapu by midday."
-      },
-      {
-        "day": "Wed",
-        "icon": "snow",
-        "temp_text": "Teens",
-        "temp_kind": "l",
-        "text": "Light snow showers. Well below zero at night."
-      },
-      {
-        "day": "Thu",
+        "day": "Sun",
         "icon": "sun",
-        "temp_text": "Cold",
-        "temp_kind": "l",
-        "text": "Sunny and cold after a bitter morning."
+        "temp_text": "Above normal",
+        "temp_kind": "h",
+        "text": "Sunny and milder. Breezy east of the mountains late."
+      },
+      {
+        "day": "Mon",
+        "icon": "sun",
+        "temp_text": "Mild",
+        "text": "Sunny. Cold mornings, lows near 7 at Angel Fire and Red River Sunday night."
+      },
+      {
+        "day": "Tue",
+        "icon": "pcloud",
+        "temp_text": "Mild",
+        "text": "Mostly sunny with a breezy passing trough."
       },
       {
         "day": "Fri",
         "icon": "sun",
-        "temp_text": "Near normal",
-        "text": "Christmas Day. Sunny and milder, highs in the 30s."
+        "temp_text": "Well above normal",
+        "temp_kind": "h",
+        "text": "New Year's Day. Warmest day of the week, then a small chance of snow showers at night."
       },
       {
         "day": "Sat",
-        "icon": "sun",
-        "temp_text": "Above normal",
-        "temp_kind": "h",
-        "text": "Dry and milder. Warming continues Sunday."
+        "icon": "snow",
+        "temp_text": "Cooler",
+        "temp_kind": "l",
+        "flag": true,
+        "text": "Snow showers likely with a strong Pacific storm. Timing still uncertain."
       }
     ],
     "snowpack": [
       {
         "station": "Taos Ski Valley",
         "elev": "11,020 ft",
-        "depth": "18 in",
-        "swe": "4.8 in"
+        "depth": "22 in",
+        "swe": "5.3 in"
       },
       {
         "station": "Red River",
         "elev": "9,840 ft",
-        "depth": "2 in",
-        "swe": "0.6 in"
+        "depth": "4 in",
+        "swe": "0.9 in"
       },
       {
         "station": "Sipapu",
         "elev": "8,740 ft",
-        "depth": "1 in",
-        "swe": "0.2 in"
+        "depth": "5 in",
+        "swe": "0.6 in"
       },
       {
         "station": "Angel Fire",
         "elev": "9,330 ft",
-        "depth": "2 in",
-        "swe": "0.6 in"
+        "depth": "5 in",
+        "swe": "1.0 in"
       }
     ],
-    "snow_note": "NRCS SNOTEL readings near each ski area (Taos Powderhorn, Red River Pass #2, Tres Ritos and Palo), from Monday's start-of-day report. These are before the storm, and the lower stations have very little snow on the ground, so Tuesday and Wednesday's snow will be a big share of what's there.",
+    "snow_note": "NRCS SNOTEL readings near each ski area (Taos Powderhorn, Red River Pass #2, Tres Ritos and Palo) from Thursday night and Friday night. Taos Powderhorn is at about 70 percent of its usual water content for late December, while the lower stations near Red River, Sipapu and Angel Fire sit well below normal even after last week's storm.",
     "ski_title": "Ski areas",
     "ski_col": "Status",
     "ski": [
       {
         "name": "Sipapu",
-        "status": "Open · 4 of 6 lifts · 9 of 45 runs",
+        "status": "Open · 4 of 6 lifts · 14 of 45 runs",
         "key": true
       },
       {
         "name": "Taos Ski Valley",
-        "status": "Open · 9 of 13 lifts · 34 of 113 runs"
+        "status": "Open · 11 of 13 lifts · 41 of 113 runs"
       },
       {
         "name": "Ski Santa Fe",
-        "status": "Open · 5 of 7 lifts · 57 of 87 runs"
+        "status": "Open · 7 of 7 lifts · 79 of 87 runs"
       },
       {
         "name": "Red River",
-        "status": "Open · 5 of 7 lifts · 15 of 64 runs"
+        "status": "Open · 6 of 7 lifts · 28 of 64 runs"
       },
       {
         "name": "Angel Fire",
-        "status": "Open · 6 of 8 lifts · 12 of 95 runs"
+        "status": "Open · 6 of 8 lifts · 18 of 95 runs"
       },
       {
         "name": "Pajarito",
@@ -422,45 +421,45 @@
       },
       {
         "name": "Sandia Peak",
-        "status": "Open · 2 of 4 lifts · 2 of 35 runs"
+        "status": "Open · 2 of 4 lifts · 3 of 35 runs"
       }
     ],
-    "ski_note": "Lift and run counts come from OnTheSnow's weekend listing of each resort's report, so check the resort before you go. Tuesday and Wednesday's snow should open more terrain, though the cold Wednesday night and Thursday morning will be hard on lift riders. Resort bases include man-made snow.",
+    "ski_note": "Lift and run counts come from OnTheSnow's listing of each resort's report on Friday and Saturday, so check the resort before you go. Last week's storm added up to 17 inches at the resorts, and Ski Santa Fe now has most of its terrain open. No new snow is expected until next weekend.",
     "panels": [
       {
-        "kicker": "Today",
-        "title": "Snow and wind arrive",
+        "kicker": "Christmas Eve",
+        "title": "-20 at Angel Fire, coldest in the lower 48",
         "paras": [
-          "Snow showers spread across the northern mountains today as a strong cold front crossed. Local reports near Sipapu showed about 6 inches of new snow by late morning and 8 inches around midday. SNOTEL estimates that NWS Albuquerque logged around 11 AM to noon had 9 inches at Rio Santa Barbara, 7 near Ski Santa Fe, 4 at Tres Ritos and Taos Pueblo, 3 at Taos Powderhorn and Gallegos Peak, and 2 at Tolby near Eagle Nest and near Pajarito. Near Sipapu that's running ahead of NWS Albuquerque's early-morning forecast, which had roughly 3 to 5 inches by midday there. Taos Ski Valley and Tres Ritos are about on track.",
-          "Crosswinds gust 40 to 50 mph in many places this afternoon and around 60 mph in the south central mountains, with blowing snow in the high country."
-        ]
-      },
-      {
-        "kicker": "Tonight and Wednesday",
-        "title": "Lighter snow showers",
-        "paras": [
-          "NWS Albuquerque has had the southern Sangre de Cristos under a Winter Storm Warning since early Monday, calling for storm totals of 6 to 12 inches, near 14 on the tallest peaks. Its advisory calls for 2 to 7 inches in the northern Sangres, the east slopes, the Tusas Mountains, Chama and Glorieta Pass, up to 10 on the high peaks, and 2 to 5 inches in the upper Rio Grande Valley and over Raton Pass. Both run until 5 PM Wednesday.",
-          "Most of what's left is light. The point forecast near Trampas has 1 to 3 more inches tonight and 1 to 2 Wednesday, while Red River and Angel Fire get around an inch or less tonight and less than an inch Wednesday. A Cold Weather Advisory follows for Red River and Angel Fire from 5 PM Wednesday to 8 AM Thursday."
+          "The NWS station at Angel Fire Airport fell to -19.7 around 1 AM Thursday, Christmas Eve, and a spot about 4 miles west of Questa also reached -20. The NWS Weather Prediction Center's national low for Thursday listed both at -20, the coldest in the lower 48 that day, as meteorologist Grant Tosterud shared Christmas Day.",
+          "That came in 7 degrees colder than the -13 NWS forecast this page showed for Angel Fire on Tuesday. The New Mexico Climate Center's ZiaMet network had -18 near Taos that morning, and Christmas morning was cold too, with Angel Fire Airport near -8."
         ]
       },
       {
         "kicker": "Explainer",
-        "title": "Why Wednesday night gets so cold",
+        "title": "Why the Moreno Valley got so cold",
         "paras": [
-          "After the storm, skies clear and the wind goes light over a fresh layer of snow. Snow reflects sunlight by day and gives off heat quickly at night, and with no clouds to hold that heat in, the air near the ground cools fast. Cold, heavy air then drains into the valleys and pools there.",
-          "That's why NWS Albuquerque calls Wednesday night the coldest of the season so far, with lows near -13 at Angel Fire, -11 at Red River and -8 at Chama and Questa, while higher slopes stay a bit warmer. Wind chills at Red River can reach -26. Extreme Cold Warnings and Cold Weather Advisories run into Thursday morning."
+          "Clear skies, calm wind and a fresh layer of snow set up a perfect night for cooling. Snow gives off heat quickly, and with no clouds to hold it in, the air touching the snow chills fast. Cold air is heavy, so it drains off the slopes and pools in valley bottoms like the Moreno Valley around Angel Fire and Eagle Nest.",
+          "Angel Fire Airport shows how fragile that is. With calm wind it fell to about -19 around 1 AM. Then a light breeze started stirring warmer air down from above, and by 2:35 AM, with a west wind of 15 mph, it had jumped to -2."
         ]
       },
       {
-        "kicker": "Christmas",
-        "title": "Dry and warming",
+        "kicker": "This week",
+        "title": "Dry and steadily milder",
         "paras": [
-          "Thursday is sunny but cold, with highs from the upper teens at Red River to the low 30s at Mora and Pecos. Christmas Day is sunny with highs in the 30s in the mountain towns.",
-          "NWS Albuquerque expects a warming, dry trend from Thursday through the weekend, with temperatures above average in most areas by Sunday and gusty wind over the peaks."
+          "NWS Albuquerque expects dry weather through at least Thursday with a warming trend. Highs run in the mid 30s at Red River and Angel Fire and the 40s in Taos, Questa and Mora early in the week, reaching above average by Wednesday and well above average Thursday and New Year's Day.",
+          "Nights stay cold in the valleys, with lows near 7 at Red River, Angel Fire, Questa and Taos on Sunday night before warming into the teens and 20s later in the week. Passing troughs Sunday and Tuesday bring breezy to windy afternoons, mainly east of the mountains."
+        ]
+      },
+      {
+        "kicker": "Next weekend",
+        "title": "Pacific storm likely Jan 2–3",
+        "paras": [
+          "A potent Pacific storm is set to reach the West Coast Friday and could close off an upper low that pulls a long plume of moisture into Arizona and western New Mexico Friday and Saturday. NWS Albuquerque says confidence is fairly high in winter weather impacts and strong wind across northern and central New Mexico next weekend, but the track and timing are still uncertain.",
+          "Point forecasts already have snow showers likely Saturday, Jan 2, at Angel Fire, Red River, Questa and Taos, with a 70 to 90 percent chance in the north. Amounts aren't out yet."
         ]
       }
     ],
-    "sources": "NWS Albuquerque forecast discussion (Tue 12:29 PM), winter weather message (Tue 1:48 PM), SNOTEL storm reports (Tue 1:24 PM) and point forecasts (Tue 2:15 PM), Taos County Sheriff's Office road notice (Tue late morning), local new snow reports near Sipapu (Tue late morning and midday), NRCS SNOTEL, OnTheSnow resort listing.",
+    "sources": "NWS Angel Fire Airport observations (Thu Dec 24), NWS Weather Prediction Center national low for Dec 24 as shared by meteorologist Grant Tosterud (Dec 25), New Mexico Climate Center ZiaMet lows (Dec 24), NWS Albuquerque forecast discussion (Sat 4:25 PM) and point forecasts (Sat 2:15 PM), NRCS SNOTEL, OnTheSnow resort listing.",
     "town_title": "Mountain towns",
     "tables": [
       {
@@ -476,49 +475,49 @@
               "name": "I-25 north",
               "sub": "Raton Pass – Las Vegas"
             },
-            "Snow showers to Wed"
+            "Dry, breezy Sun"
           ],
           [
             {
               "name": "I-25 central",
               "sub": "Las Vegas – Santa Fe – Albuquerque"
             },
-            "Light snow to Wed"
+            "Dry"
           ],
           [
             {
               "name": "I-25 south",
               "sub": "Albuquerque – Las Cruces"
             },
-            "Gusty wind, easing"
+            "Dry"
           ],
           [
             {
               "name": "I-40 east",
               "sub": "Texas line – Clines Corners – Albuquerque"
             },
-            "Snow and rain showers"
+            "Dry, windy at times"
           ],
           [
             {
               "name": "I-40 west",
               "sub": "Albuquerque – Gallup – Arizona line"
             },
-            "Improving today"
+            "Dry"
           ],
           [
             {
               "name": "Mountain highways",
               "sub": "NM-518, US-64, NM-434, NM-38, NM-75, NM-150, NM-68"
             },
-            "Snow-packed, icy"
+            "Dry, cold mornings"
           ]
         ],
         "key_rows": [
           0,
           5
         ],
-        "note": "The Taos County Sheriff's Office said late Tuesday morning that nearly all roads in Taos County are snow-packed and icy, and asked people to stay home unless they need to travel. NWS Albuquerque says snow and blowing snow can slow travel through Wednesday, with precipitation focused on eastern New Mexico and the north central mountains this afternoon and conditions improving across western and central New Mexico. Mountain highways in the Sangres stay snow-covered, and roads that melt during the day will refreeze as temperatures drop below zero Wednesday night. Call 511 or check NMRoads before you go."
+        "note": "NWS Albuquerque expects dry weather on all routes through at least Thursday, with breezy to windy afternoons on I-25 north and I-40 east Sunday and Tuesday. Mountain roads can still have icy shaded spots on cold mornings after last week's snow. Roads could turn wintry with the storm next weekend, Jan 2 and 3. Call 511 or check NMRoads before you go."
       }
     ]
   }
