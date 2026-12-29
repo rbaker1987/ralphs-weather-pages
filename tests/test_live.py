@@ -11,7 +11,8 @@ def test_live_box_carries_the_forecast_date_and_starts_hidden():
     assert 'id="live" class="live" hidden' in html
     assert 'data-date="2026-12-11"' in html
     assert 'data-tz="America/Chicago"' in html
-    assert "This forecast is from Friday, Dec 11." in html
+    assert "Last updated Dec 11." in html
+    assert "hasn't posted" not in html
 
 
 def test_odd_date_label_skips_the_stale_note_instead_of_failing():

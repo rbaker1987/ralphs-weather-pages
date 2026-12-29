@@ -3,7 +3,7 @@
  * The pages are rebuilt once a day, so two things can't be baked in:
  *  1. Active NWS alerts. They're fetched from api.weather.gov when the page opens.
  *     If the fetch fails or there are no alerts, nothing is shown.
- *  2. A note when the page is out of date: if the visitor's date (in the page's time
+ *  2. A plain "Last updated" line when the page is out of date: if the visitor's date (in the page's time
  *     zone) is two or more days past the forecast date, or one day past and after
  *     10 AM, the note that render.py wrote into the page is shown.
  *
