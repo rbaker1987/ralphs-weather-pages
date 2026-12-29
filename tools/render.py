@@ -167,8 +167,8 @@ def footer(links, sources):
   </footer>'''
 
 
-# Live notices (assets/live.js): active NWS alerts fetched when the page opens, and a note
-# shown when the page is out of date. Both stay hidden unless there's something to say.
+# Live notices (assets/live.js): active NWS alerts fetched when the page opens, and a plain
+# "Last updated" line shown when the page is out of date. Both stay hidden unless there's something to say.
 LIVE = {
     "et": {"tz": "America/Chicago", "office": "NWS Shreveport", "office_url": "https://www.weather.gov/shv/",
            "alerts": "https://api.weather.gov/alerts/active?area=TX&status=actual", "sender": "NWS Shreveport",
@@ -184,11 +184,11 @@ def live(page, date_label):
     c = LIVE[page]
     try:
         when = datetime.strptime(date_label, "%A, %b %d, %Y")
-        short, iso = f"{when:%A}, {when:%b} {when.day}", f"{when:%Y-%m-%d}"
+        short, iso = f"{when:%b} {when.day}", f"{when:%Y-%m-%d}"
     except ValueError:  # an odd date label skips the out-of-date note rather than breaking the daily build
         short, iso = date_label, ""
     return f'''  <div id="live" class="live" hidden data-tz="{c["tz"]}" data-date="{iso}" data-alerts="{e(c["alerts"])}" data-sender="{e(c["sender"])}">
-    <p class="stale" hidden>This forecast is from {e(short)}. Today's update hasn't posted yet, so check <a href="{c["office_url"]}">{c["office"]}</a> for the latest.</p>
+    <p class="stale" hidden>Last updated {e(short)}. <a href="{c["office_url"]}">{c["office"]}</a> has the latest forecast.</p>
     <div class="alerts" hidden aria-live="polite">
       <h2>{e(c["title"])}</h2>
       <ul></ul>
